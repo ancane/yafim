@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — yafim</title>
+<meta name="description" content="What yafim, the dual-panel file manager, sends from your computer and what it keeps on it: no accounts, no analytics, crash reports only with your consent, an update check you can turn off.">
+<meta name="theme-color" content="#0B0F14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:        #0B0F14;
+    --panel:     #11161D;
+    --border:    #1E2630;
+    --border-2:  #2A3644;
+    --text:      #E6EDF3;
+    --muted:     #8B98A5;
+    --faint:     #7E8D9C;
+    --accent:    #3DDC84;
+    --accent-dim:#1F7A4D;
+    --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: rgba(61, 220, 132, 0.25); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: #5CE79A; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* ── Nav: the home page's, its links pointing back there ── */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(11, 15, 20, 0.85);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand {
+    display: flex; align-items: center; gap: 10px; min-height: 44px;
+    font-family: var(--mono); font-weight: 700; font-size: 18px; letter-spacing: -0.02em;
+    color: var(--text); text-decoration: none;
+  }
+  .brand:hover { color: var(--text); }
+  .brand .dot {
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 10px rgba(61, 220, 132, 0.8);
+  }
+  .nav-links { display: flex; align-items: center; gap: 20px; }
+  .nav-links a {
+    font-family: var(--mono); font-size: 13px; color: var(--muted); text-decoration: none;
+    padding: 12px 10px; transition: color 200ms ease;
+  }
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a.btn {
+    background: var(--accent); color: #062015; font-weight: 600; font-size: 14px;
+    border-radius: 8px; padding: 10px 22px; min-height: 44px;
+    display: inline-flex; align-items: center;
+  }
+  .nav-links a.btn:hover { background: #5CE79A; color: #062015; }
+  @media (max-width: 720px) {
+    .nav .wrap { padding: 0 16px; }
+    .nav-inner { height: 56px; }
+    .brand { font-size: 16px; }
+    .nav-links { gap: 6px; }
+    .nav-links .lg { display: none; }
+    .nav-links a.btn { padding: 0 10px; font-size: 12px; }
+  }
+
+  /* ── The policy: one readable column ── */
+  main { padding: 64px 0 80px; }
+  .doc { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .eyebrow {
+    font-family: var(--mono); font-size: 13px; color: var(--accent);
+    letter-spacing: 0.02em; margin-bottom: 12px;
+  }
+  h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; }
+  .lede { color: var(--muted); font-size: 18px; margin-top: 16px; }
+  .summary {
+    margin-top: 32px; padding: 20px 24px;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+  }
+  .summary ul { list-style: none; display: grid; gap: 8px; }
+  .summary li { padding-left: 22px; position: relative; }
+  .summary li::before {
+    content: ""; position: absolute; left: 2px; top: 0.62em;
+    width: 7px; height: 7px; border-radius: 50%; background: var(--accent);
+  }
+  h2 {
+    font-size: 22px; font-weight: 600; letter-spacing: -0.01em;
+    margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border);
+  }
+  h3 { font-family: var(--mono); font-size: 15px; font-weight: 600; margin-top: 28px; color: var(--text); }
+  p, ul.list { margin-top: 12px; }
+  ul.list { padding-left: 20px; display: grid; gap: 6px; }
+  ul.list li::marker { color: var(--faint); }
+  code {
+    font-family: var(--mono); font-size: 0.9em;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 5px; padding: 1px 6px;
+  }
+  .muted { color: var(--muted); }
+  .updated { margin-top: 48px; font-family: var(--mono); font-size: 13px; color: var(--faint); }
+
+  /* ── Footer: the home page's ── */
+  footer { border-top: 1px solid var(--border); padding: 40px 0; }
+  .foot {
+    display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between;
+    font-family: var(--mono); font-size: 12.5px; color: var(--faint);
+  }
+  .foot a { color: var(--muted); text-decoration: none; transition: color 200ms ease; }
+  .foot a:hover { color: var(--accent); }
+  .foot a[aria-current] { color: var(--accent); }
+  .foot .flinks { display: flex; gap: 22px; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./" aria-label="yafim home"><span class="dot" aria-hidden="true"></span>yafim</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="./#features">features</a>
+      <a href="./#keys" class="lg">keys</a>
+      <a href="https://github.com/ancane/yafim" class="lg">github</a>
+      <a class="btn" href="https://github.com/ancane/yafim/releases/latest">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="doc">
+    <p class="eyebrow">privacy</p>
+    <h1>Privacy policy</h1>
+    <p class="lede">yafim is a file manager that runs on your computer. It has no accounts, no ads and no analytics. This page says exactly what it sends, when, and what it keeps.</p>
+
+    <div class="summary" aria-label="In short">
+      <ul>
+        <li>Your files, folders and settings never leave your computer because of yafim.</li>
+        <li>A crash report is sent only after a crash, only if you agree, and you see it first.</li>
+        <li>The update check is off until you turn it on, and only reads one small file.</li>
+        <li>Nothing else: no usage statistics, no “started” pings, no tracking.</li>
+      </ul>
+    </div>
+
+    <p>This policy applies to the yafim app on macOS, Linux and Windows, and to this website.</p>
+
+    <h2>What yafim sends</h2>
+
+    <h3>Crash reports — only with your consent</h3>
+    <p>If yafim crashes, it writes a report on your computer. The next time it starts, it shows you the whole report and asks whether to send it: <em>Send report</em>, <em>Don't send</em> or <em>Always send</em>. You can change this at any time in Settings › Crash reports (Ask, Always send or Never). Ask is the default.</p>
+    <p>A report holds:</p>
+    <ul class="list">
+      <li>yafim's version, your operating system and its version, and the processor type;</li>
+      <li>the error message and where in yafim's code it happened;</li>
+      <li>how long yafim had been running, and the time.</li>
+    </ul>
+    <p>Before a report is written, anything that looks like a file or folder path, your user name, or a server or share name is replaced with a placeholder such as <code>&lt;path&gt;</code> or <code>&lt;host&gt;</code>. A report holds no file contents.</p>
+    <p>Reports go to <a href="https://sentry.io/privacy/">Sentry</a>, in its EU region, and are used only to find and fix the crash. Like any web server, Sentry sees the internet address the report comes from. A report that is sent is deleted from your computer. One you don't send stays in yafim's reports folder, beside its settings, where you can read or delete it.</p>
+
+    <h3>The update check — only if you turn it on</h3>
+    <p>On its second start, yafim asks whether it may check for new versions; until you say yes, it never does. When the check is on, yafim reads one file, <code>latest.json</code>, from this project's releases on GitHub, at start and at most once a day. The request carries nothing about you or your files. GitHub sees your internet address, as it does for any download, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+    <p>A new version downloads only when you choose to install it, from the same place. You can turn the check off at any time in Settings › Updates.</p>
+
+    <h2>What stays on your computer</h2>
+    <p>Everything else yafim keeps is stored on your computer only, in its settings folder: your settings and key bindings, quick folders, folder history, saved searches, saved servers and the like. yafim does not copy any of it anywhere.</p>
+    <p>Passwords you ask yafim to remember are kept in your system's own password store: the Keychain on macOS, Credential Manager on Windows, the Secret Service on Linux. yafim never stores them in its own files.</p>
+
+    <h2>Connections you start</h2>
+    <p>When you open a server, a network share, a cloud drive or a container — over SSH, FTP, WebDAV, S3, rclone, Docker or Podman — yafim connects from your computer straight to that service, using the details you give it. Nothing passes through the author or any service of yafim's. What those services see is up to them and their own privacy policies.</p>
+    <p>The Markdown preview does not load pictures from the web, and yafim opens web links only when you click them, in your own browser.</p>
+
+    <h2>This website</h2>
+    <p>This site is hosted on <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection">GitHub Pages</a>, which keeps its own server logs. The site has no analytics, no cookies and no trackers. Its fonts come from Google Fonts, so your browser asks Google for them; see <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts' privacy notes</a>.</p>
+
+    <h2>Children</h2>
+    <p>yafim collects no personal data from anyone, children included.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If what yafim sends ever changes, this page will change first, the date below will move, and the change will be in the release notes of the version that brings it.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy, or a report you'd like deleted: open an issue at <a href="https://github.com/ancane/yafim/issues">github.com/ancane/yafim/issues</a>.</p>
+
+    <p class="updated">Last updated: November 27, 2026</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>yafim — Yet Another File Manager · Rust + egui</span>
+    <nav class="flinks" aria-label="Footer">
+      <a href="./#features">features</a>
+      <a href="./#keys">keys</a>
+      <a href="privacy.html" aria-current="page">privacy</a>
+      <a href="https://github.com/ancane/yafim">github</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
