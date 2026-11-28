@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of use — yafim</title>
+<meta name="description" content="The terms for using yafim, the dual-panel file manager: free to use, provided as is, keep backups of what matters.">
+<meta name="theme-color" content="#0B0F14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:        #0B0F14;
+    --panel:     #11161D;
+    --border:    #1E2630;
+    --border-2:  #2A3644;
+    --text:      #E6EDF3;
+    --muted:     #8B98A5;
+    --faint:     #7E8D9C;
+    --accent:    #3DDC84;
+    --accent-dim:#1F7A4D;
+    --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: rgba(61, 220, 132, 0.25); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: #5CE79A; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* ── Nav: the home page's, its links pointing back there ── */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(11, 15, 20, 0.85);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand {
+    display: flex; align-items: center; gap: 10px; min-height: 44px;
+    font-family: var(--mono); font-weight: 700; font-size: 18px; letter-spacing: -0.02em;
+    color: var(--text); text-decoration: none;
+  }
+  .brand:hover { color: var(--text); }
+  .brand .dot {
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 10px rgba(61, 220, 132, 0.8);
+  }
+  .nav-links { display: flex; align-items: center; gap: 20px; }
+  .nav-links a {
+    font-family: var(--mono); font-size: 13px; color: var(--muted); text-decoration: none;
+    padding: 12px 10px; transition: color 200ms ease;
+  }
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a.btn {
+    background: var(--accent); color: #062015; font-weight: 600; font-size: 14px;
+    border-radius: 8px; padding: 10px 22px; min-height: 44px;
+    display: inline-flex; align-items: center;
+  }
+  .nav-links a.btn:hover { background: #5CE79A; color: #062015; }
+  @media (max-width: 720px) {
+    .nav .wrap { padding: 0 16px; }
+    .nav-inner { height: 56px; }
+    .brand { font-size: 16px; }
+    .nav-links { gap: 6px; }
+    .nav-links .lg { display: none; }
+    .nav-links a.btn { padding: 0 10px; font-size: 12px; }
+  }
+
+  /* ── The policy: one readable column ── */
+  main { padding: 64px 0 80px; }
+  .doc { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .eyebrow {
+    font-family: var(--mono); font-size: 13px; color: var(--accent);
+    letter-spacing: 0.02em; margin-bottom: 12px;
+  }
+  h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; }
+  .lede { color: var(--muted); font-size: 18px; margin-top: 16px; }
+  .summary {
+    margin-top: 32px; padding: 20px 24px;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+  }
+  .summary ul { list-style: none; display: grid; gap: 8px; }
+  .summary li { padding-left: 22px; position: relative; }
+  .summary li::before {
+    content: ""; position: absolute; left: 2px; top: 0.62em;
+    width: 7px; height: 7px; border-radius: 50%; background: var(--accent);
+  }
+  h2 {
+    font-size: 22px; font-weight: 600; letter-spacing: -0.01em;
+    margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border);
+  }
+  h3 { font-family: var(--mono); font-size: 15px; font-weight: 600; margin-top: 28px; color: var(--text); }
+  p, ul.list { margin-top: 12px; }
+  ul.list { padding-left: 20px; display: grid; gap: 6px; }
+  ul.list li::marker { color: var(--faint); }
+  code {
+    font-family: var(--mono); font-size: 0.9em;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 5px; padding: 1px 6px;
+  }
+  .muted { color: var(--muted); }
+  .updated { margin-top: 48px; font-family: var(--mono); font-size: 13px; color: var(--faint); }
+
+  /* ── Footer: the home page's ── */
+  footer { border-top: 1px solid var(--border); padding: 40px 0; }
+  .foot {
+    display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between;
+    font-family: var(--mono); font-size: 12.5px; color: var(--faint);
+  }
+  .foot a { color: var(--muted); text-decoration: none; transition: color 200ms ease; }
+  .foot a:hover { color: var(--accent); }
+  .foot a[aria-current] { color: var(--accent); }
+  .foot .flinks { display: flex; gap: 22px; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./" aria-label="yafim home"><span class="dot" aria-hidden="true"></span>yafim</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="./#features">features</a>
+      <a href="./#keys" class="lg">keys</a>
+      <a href="https://github.com/ancane/yafim" class="lg">github</a>
+      <a class="btn" href="https://github.com/ancane/yafim/releases/latest">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="doc">
+    <p class="eyebrow">terms</p>
+    <h1>Terms of use</h1>
+    <p class="lede">yafim is free to download and use. These terms say what you may do with it, what it comes with, and what it doesn't.</p>
+
+    <div class="summary" aria-label="In short">
+      <ul>
+        <li>Free for personal and commercial use, on as many computers as you like.</li>
+        <li>Please don't resell it, redistribute it or take it apart.</li>
+        <li>It comes as is. yafim moves and deletes files, so keep backups of what matters.</li>
+        <li>Your files stay yours; the <a href="privacy.html">privacy policy</a> says what yafim sends.</li>
+      </ul>
+    </div>
+
+    <p>These terms are an agreement between you and yafim's author ("the author") about the yafim app for macOS, Linux and Windows, its updates, and its documentation ("yafim"). By downloading, installing or using yafim you accept them. If you don't, please don't use it.</p>
+
+    <h2>1. Your licence</h2>
+    <p>The author gives you a free, non-exclusive, non-transferable licence to install and use yafim on any number of computers you own or control, for personal or commercial work. The licence lasts until it ends as described in section 8.</p>
+    <p>yafim is licensed to you, not sold. The author keeps all rights not given here, including the copyright in the app, its documentation, its name and its icon.</p>
+
+    <h2>2. What you may not do</h2>
+    <ul class="list">
+      <li>sell, rent, lend or charge for yafim, or redistribute it, alone or in a bundle, except by linking to this site or the official releases on GitHub;</li>
+      <li>reverse engineer, decompile or disassemble yafim, except as far as the law allows it despite this term;</li>
+      <li>change yafim and pass the changed copy on, or remove its notices;</li>
+      <li>use the name “yafim” or its icon in a way that suggests the author made or endorses something they didn't;</li>
+      <li>use yafim against the law or to harm others' computers or data.</li>
+    </ul>
+    <p>Settings, themes, key bindings, translations and tools you make yourself are yours, and you may share them freely.</p>
+
+    <h2>3. Open-source parts</h2>
+    <p>yafim includes open-source components, each under its own licence, which applies to that component in place of these terms where they differ. Among them are the JetBrains Mono, DejaVu, Noto and Symbols Nerd Font typefaces, the base24 colour schemes of the Tinted Theming project, the UnRAR library, and the Rust libraries yafim is built with, such as egui and eframe. Their licences let you use them, but not, for UnRAR, to recreate the RAR compression format.</p>
+
+    <h2>4. Updates</h2>
+    <p>yafim can check for new versions, only if you allow it (see the <a href="privacy.html">privacy policy</a>), and installs one only when you choose to. The author may change, add or remove features in new versions, or stop making new versions, without notice. These terms apply to every version, unless a version comes with terms of its own.</p>
+
+    <h2>5. Your files are your responsibility</h2>
+    <p>yafim copies, moves, renames and deletes files, on your computer and on servers you connect to, as you tell it to. Some of these can't be undone: deleting permanently, overwriting a file, or changing a file on a server. Check what you are about to do, and keep backups of anything that matters to you. The author can't recover lost files.</p>
+    <p>What you do with yafim on servers, shares, cloud drives and containers is between you and whoever runs them, under their terms.</p>
+
+    <h2>6. No warranty</h2>
+    <p>yafim is provided “as is” and “as available”, free of charge, without any warranty, express or implied, including any warranty that it is fit for a particular purpose, free of errors or uninterrupted, or that it will keep your data safe, to the fullest extent the law allows.</p>
+
+    <h2>7. Limitation of liability</h2>
+    <p>To the fullest extent the law allows, the author is not liable for any indirect, incidental, special or consequential damages, or for any loss of data, profits, revenue or business, arising from your use of yafim or your inability to use it, even if the author was told such damages were possible. Since yafim is free, the author's total liability for any claim is limited to zero, or the smallest amount the law permits. Nothing here limits liability that the law does not allow to be limited.</p>
+
+    <h2>8. Ending these terms</h2>
+    <p>You may stop using yafim at any time by uninstalling it. Your licence ends by itself if you break these terms; you must then stop using yafim and delete your copies. Sections 3, 5, 6, 7 and 10 remain in force after that.</p>
+
+    <h2>9. Privacy</h2>
+    <p>The <a href="privacy.html">privacy policy</a> says what yafim sends, when, and what it keeps on your computer. It is part of these terms.</p>
+
+    <h2>10. Governing law</h2>
+    <p>These terms are governed by the laws of Ukraine. Before going to court, please raise any dispute with the author so it can be resolved between you. Otherwise, the courts of Ukraine have jurisdiction, unless the law of the country you live in gives you, as a consumer, the right to bring proceedings there.</p>
+
+    <h2>11. Changes to these terms</h2>
+    <p>The author may update these terms. The date below shows when they last changed, and a change that matters will be mentioned in the release notes of the next version. Using yafim after a change means you accept the new terms.</p>
+
+    <h2>12. Contact</h2>
+    <p>Questions about these terms: open an issue at <a href="https://github.com/ancane/yafim/issues">github.com/ancane/yafim/issues</a>.</p>
+
+    <p class="updated">Last updated: November 28, 2026</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>yafim — Yet Another File Manager · Rust + egui</span>
+    <nav class="flinks" aria-label="Footer">
+      <a href="./#features">features</a>
+      <a href="./#keys">keys</a>
+      <a href="privacy.html">privacy</a>
+      <a href="terms.html" aria-current="page">terms</a>
+      <a href="https://github.com/ancane/yafim">github</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
