@@ -110,6 +110,7 @@
   }
   .muted { color: var(--muted); }
   .updated { margin-top: 48px; font-family: var(--mono); font-size: 13px; color: var(--faint); }
+  .version { font-family: var(--mono); font-size: 13px; color: var(--faint); margin-top: 12px; }
 
   /* ── Footer: the home page's ── */
   footer { border-top: 1px solid var(--border); padding: 40px 0; }
@@ -142,6 +143,7 @@
     <p class="eyebrow">terms</p>
     <h1>Terms of use</h1>
     <p class="lede">yafim is free to download and use. These terms say what you may do with it, what it comes with, and what it doesn't.</p>
+    <p class="version">Version 1.1 · effective November 28, 2026</p>
 
     <div class="summary" aria-label="In short">
       <ul>
@@ -152,51 +154,69 @@
       </ul>
     </div>
 
-    <p>These terms are an agreement between you and yafim's author ("the author") about the yafim app for macOS, Linux and Windows, its updates, and its documentation ("yafim"). By downloading, installing or using yafim you accept them. If you don't, please don't use it.</p>
+    <h2>1. The agreement</h2>
+    <p>These terms are an agreement between you and yafim's author ("the author") about the yafim app for macOS, Linux and Windows, its updates and its documentation ("yafim"), however you got it: from this site, from the releases on GitHub, through Homebrew or as a Linux package. They are also yafim's end-user licence. By downloading, installing or using yafim you accept them; if you don't, please don't use it.</p>
 
-    <h2>1. Your licence</h2>
-    <p>The author gives you a free, non-exclusive, non-transferable licence to install and use yafim on any number of computers you own or control, for personal or commercial work. The licence lasts until it ends as described in section 8.</p>
+    <h2>2. Your licence</h2>
+    <p>The author gives you a free, non-exclusive, non-transferable licence to install and use yafim on any number of computers you own or control, for personal or commercial work. The licence lasts until it ends as described in section 14.</p>
     <p>yafim is licensed to you, not sold. The author keeps all rights not given here, including the copyright in the app, its documentation, its name and its icon.</p>
 
-    <h2>2. What you may not do</h2>
+    <h2>3. What you may not do</h2>
     <ul class="list">
       <li>sell, rent, lend or charge for yafim, or redistribute it, alone or in a bundle, except by linking to this site or the official releases on GitHub;</li>
       <li>reverse engineer, decompile or disassemble yafim, except as far as the law allows it despite this term;</li>
       <li>change yafim and pass the changed copy on, or remove its notices;</li>
       <li>use the name “yafim” or its icon in a way that suggests the author made or endorses something they didn't;</li>
-      <li>use yafim against the law or to harm others' computers or data.</li>
+      <li>use yafim against the law, to infringe anyone's rights, or to harm others' computers or data.</li>
     </ul>
     <p>Settings, themes, key bindings, translations and tools you make yourself are yours, and you may share them freely.</p>
 
-    <h2>3. Open-source parts</h2>
-    <p>yafim includes open-source components, each under its own licence, which applies to that component in place of these terms where they differ. Among them are the JetBrains Mono, DejaVu, Noto and Symbols Nerd Font typefaces, the base24 colour schemes of the Tinted Theming project, the UnRAR library, and the Rust libraries yafim is built with, such as egui and eframe. Their licences let you use them, but not, for UnRAR, to recreate the RAR compression format.</p>
-
-    <h2>4. Updates</h2>
-    <p>yafim can check for new versions, only if you allow it (see the <a href="privacy.html">privacy policy</a>), and installs one only when you choose to. The author may change, add or remove features in new versions, or stop making new versions, without notice. These terms apply to every version, unless a version comes with terms of its own.</p>
+    <h2>4. Your files and content</h2>
+    <p>yafim works on your files where they are; it uploads nothing of yours to the author, and the author claims no rights in your files. You are responsible for having the right to the files you work with, and for what you do with them.</p>
 
     <h2>5. Your files are your responsibility</h2>
-    <p>yafim copies, moves, renames and deletes files, on your computer and on servers you connect to, as you tell it to. Some of these can't be undone: deleting permanently, overwriting a file, or changing a file on a server. Check what you are about to do, and keep backups of anything that matters to you. The author can't recover lost files.</p>
-    <p>What you do with yafim on servers, shares, cloud drives and containers is between you and whoever runs them, under their terms.</p>
+    <p>yafim copies, moves, renames and deletes files, on your computer and on servers you connect to, as you tell it to. Some of these can't be undone: deleting permanently, overwriting a file, or changing a file on a server. Check what you are about to do, and keep backups of anything that matters to you. yafim is not a backup tool, and the author can't recover lost files.</p>
 
-    <h2>6. No warranty</h2>
-    <p>yafim is provided “as is” and “as available”, free of charge, without any warranty, express or implied, including any warranty that it is fit for a particular purpose, free of errors or uninterrupted, or that it will keep your data safe, to the fullest extent the law allows.</p>
+    <h2>6. Other people's services</h2>
+    <p>Servers, network shares, cloud drives, containers and other tools you use through yafim — SSH, FTP, WebDAV, S3 storage, rclone, Docker, Podman, git, ffmpeg and the like — belong to others. Their own terms apply to your use of them, and the author is not responsible for whether they are available or how they handle your data. The same goes for websites linked from yafim or this site.</p>
 
-    <h2>7. Limitation of liability</h2>
-    <p>To the fullest extent the law allows, the author is not liable for any indirect, incidental, special or consequential damages, or for any loss of data, profits, revenue or business, arising from your use of yafim or your inability to use it, even if the author was told such damages were possible. Since yafim is free, the author's total liability for any claim is limited to zero, or the smallest amount the law permits. Nothing here limits liability that the law does not allow to be limited.</p>
+    <h2>7. Open-source parts</h2>
+    <p>yafim includes open-source components, each under its own licence, which applies to that component in place of these terms where they differ. Among them are the JetBrains Mono, DejaVu, Noto and Symbols Nerd Font typefaces, the base24 colour schemes of the Tinted Theming project, the UnRAR library, and the Rust libraries yafim is built with, such as egui and eframe. Their licences let you use them, but not, for UnRAR, to recreate the RAR compression format.</p>
 
-    <h2>8. Ending these terms</h2>
-    <p>You may stop using yafim at any time by uninstalling it. Your licence ends by itself if you break these terms; you must then stop using yafim and delete your copies. Sections 3, 5, 6, 7 and 10 remain in force after that.</p>
+    <h2>8. Updates and support</h2>
+    <p>yafim can check for new versions, only if you allow it (see the <a href="privacy.html">privacy policy</a>), and installs one only when you choose to. The author may change, add or remove features in new versions, or stop making new versions, without notice. These terms apply to every version, unless a version comes with terms of its own.</p>
+    <p>Help is given on a best-effort basis through <a href="https://github.com/ancane/yafim/issues">GitHub issues</a>, with no promise of an answer, a fix or a time for either.</p>
 
-    <h2>9. Privacy</h2>
+    <h2>9. No warranty</h2>
+    <p>yafim is provided “as is” and “as available”, free of charge, without any warranty, express or implied, including any warranty that it is fit for a particular purpose, free of errors or uninterrupted, or that it will keep your data safe, to the fullest extent the law allows. Some countries don't allow excluding certain warranties; there, this section applies as far as the law permits.</p>
+
+    <h2>10. Limitation of liability</h2>
+    <p>To the fullest extent the law allows, the author is not liable for any indirect, incidental, special or consequential damages, or for any loss of data, profits, revenue or business, arising from your use of yafim or your inability to use it, even if the author was told such damages were possible. Since yafim is free, the author's total liability for any claim is limited to zero, or the smallest amount the law permits.</p>
+    <p>Nothing here limits liability for death or personal injury caused by negligence, for fraud, or for anything else the law does not allow to be limited.</p>
+
+    <h2>11. Indemnity</h2>
+    <p>If you break these terms or misuse yafim, and someone makes a claim against the author because of it, you agree to cover the author's resulting losses and reasonable costs, as far as the law of your country allows.</p>
+
+    <h2>12. Export and sanctions</h2>
+    <p>You may use yafim only in line with the export-control and sanctions laws that apply to you.</p>
+
+    <h2>13. Privacy</h2>
     <p>The <a href="privacy.html">privacy policy</a> says what yafim sends, when, and what it keeps on your computer. It is part of these terms.</p>
 
-    <h2>10. Governing law</h2>
-    <p>These terms are governed by the laws of Ukraine. Before going to court, please raise any dispute with the author so it can be resolved between you. Otherwise, the courts of Ukraine have jurisdiction, unless the law of the country you live in gives you, as a consumer, the right to bring proceedings there.</p>
+    <h2>14. Ending these terms</h2>
+    <p>You may stop using yafim at any time by uninstalling it. Your licence ends by itself if you break these terms; you must then stop using yafim and delete your copies. Sections 4, 5, 7, 9, 10, 11, 15 and 16 remain in force after that.</p>
 
-    <h2>11. Changes to these terms</h2>
-    <p>The author may update these terms. The date below shows when they last changed, and a change that matters will be mentioned in the release notes of the next version. Using yafim after a change means you accept the new terms.</p>
+    <h2>15. Governing law and your rights as a consumer</h2>
+    <p>These terms are governed by the laws of Ukraine. Before going to court, please raise any dispute with the author so it can be resolved between you. Otherwise, the courts of Ukraine have jurisdiction.</p>
+    <p>If you use yafim as a consumer, you keep the protections the law of the country you live in gives you and that can't be set aside by agreement, including in the EU and the UK, and the right to bring proceedings there.</p>
 
-    <h2>12. Contact</h2>
+    <h2>16. The rest</h2>
+    <p>If a court finds part of these terms unenforceable, that part applies as far as it can and the rest stays in force. These terms and the privacy policy are the whole agreement about yafim between you and the author. Not enforcing a term at one time doesn't give up the right to enforce it later. You may not transfer your rights under these terms; the author may, to whoever takes over yafim.</p>
+
+    <h2>17. Changes to these terms</h2>
+    <p>The author may update these terms. The version and date above show when they last changed, and a change that matters will be mentioned in the release notes of the next version. Using yafim after a change means you accept the new terms.</p>
+
+    <h2>18. Contact</h2>
     <p>Questions about these terms: open an issue at <a href="https://github.com/ancane/yafim/issues">github.com/ancane/yafim/issues</a>.</p>
 
     <p class="updated">Last updated: November 28, 2026</p>

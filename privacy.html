@@ -110,6 +110,13 @@
   }
   .muted { color: var(--muted); }
   .updated { margin-top: 48px; font-family: var(--mono); font-size: 13px; color: var(--faint); }
+  .version { font-family: var(--mono); font-size: 13px; color: var(--faint); margin-top: 12px; }
+  /* Tables scroll inside their own box on a narrow screen, never the page. */
+  .table { margin-top: 16px; overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-top: 1px solid var(--border); }
+  thead th { border-top: 0; background: var(--panel); font-family: var(--mono); font-size: 13px; font-weight: 600; color: var(--muted); }
+  td:first-child { white-space: nowrap; font-weight: 500; }
 
   /* ── Footer: the home page's ── */
   footer { border-top: 1px solid var(--border); padding: 40px 0; }
@@ -142,17 +149,26 @@
     <p class="eyebrow">privacy</p>
     <h1>Privacy policy</h1>
     <p class="lede">yafim is a file manager that runs on your computer. It has no accounts, no ads and no analytics. This page says exactly what it sends, when, and what it keeps.</p>
+    <p class="version">Version 1.1 · effective November 28, 2026</p>
 
     <div class="summary" aria-label="In short">
       <ul>
         <li>Your files, folders and settings never leave your computer because of yafim.</li>
         <li>A crash report is sent only after a crash, only if you agree, and you see it first.</li>
         <li>The update check is off until you turn it on, and only reads one small file.</li>
-        <li>Nothing else: no usage statistics, no “started” pings, no tracking.</li>
+        <li>Nothing else: no usage statistics, no “started” pings, no tracking, nothing sold.</li>
       </ul>
     </div>
 
-    <p>This policy applies to the yafim app on macOS, Linux and Windows, and to this website.</p>
+    <p>This policy applies to the yafim app on macOS, Linux and Windows, and to this website. yafim's author ("the author") is responsible for the data described here.</p>
+
+    <h2>Principles</h2>
+    <ul class="list">
+      <li><strong>Local first.</strong> yafim works on your computer; it needs no account and no server of the author's to do its job.</li>
+      <li><strong>Your files are yours.</strong> The author never sees your files, their names or their contents.</li>
+      <li><strong>Nothing without asking.</strong> The two things yafim can send, crash reports and the update check, each wait for your yes.</li>
+      <li><strong>Nothing sold or shared.</strong> No data is sold, rented, or shared with advertisers or data brokers.</li>
+    </ul>
 
     <h2>What yafim sends</h2>
 
@@ -164,34 +180,84 @@
       <li>the error message and where in yafim's code it happened;</li>
       <li>how long yafim had been running, and the time.</li>
     </ul>
-    <p>Before a report is written, anything that looks like a file or folder path, your user name, or a server or share name is replaced with a placeholder such as <code>&lt;path&gt;</code> or <code>&lt;host&gt;</code>. A report holds no file contents.</p>
-    <p>Reports go to <a href="https://sentry.io/privacy/">Sentry</a>, in its EU region, and are used only to find and fix the crash. Like any web server, Sentry sees the internet address the report comes from. A report that is sent is deleted from your computer. One you don't send stays in yafim's reports folder, beside its settings, where you can read or delete it.</p>
+    <p>Before a report is written, anything that looks like a file or folder path, your user name, or a server or share name is replaced with a placeholder such as <code>&lt;path&gt;</code> or <code>&lt;host&gt;</code>. A report holds no file contents and no name, email or account of yours.</p>
+    <p>Reports go to Sentry, in its EU region, and are used only to find and fix the crash. Like any web server, Sentry sees the internet address the report comes from.</p>
 
     <h3>The update check — only if you turn it on</h3>
-    <p>On its second start, yafim asks whether it may check for new versions; until you say yes, it never does. When the check is on, yafim reads one file, <code>latest.json</code>, from this project's releases on GitHub, at start and at most once a day. The request carries nothing about you or your files. GitHub sees your internet address, as it does for any download, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+    <p>On its second start, yafim asks whether it may check for new versions; until you say yes, it never does. When the check is on, yafim reads one file, <code>latest.json</code>, from this project's releases on GitHub, at start and at most once a day. The request carries nothing about you or your files; GitHub sees your internet address, as it does for any download.</p>
     <p>A new version downloads only when you choose to install it, from the same place. You can turn the check off at any time in Settings › Updates.</p>
 
     <h2>What stays on your computer</h2>
-    <p>Everything else yafim keeps is stored on your computer only, in its settings folder: your settings and key bindings, quick folders, folder history, saved searches, saved servers and the like. yafim does not copy any of it anywhere.</p>
-    <p>Passwords you ask yafim to remember are kept in your system's own password store: the Keychain on macOS, Credential Manager on Windows, the Secret Service on Linux. yafim never stores them in its own files.</p>
+    <p>Everything else yafim keeps is stored on your computer only, and yafim does not copy any of it anywhere:</p>
+    <div class="table">
+      <table>
+        <thead><tr><th>What</th><th>Where</th></tr></thead>
+        <tbody>
+          <tr><td>Settings</td><td>your settings, key bindings, themes, quick folders, folder history, saved searches and saved servers, in yafim's settings folder: <code>~/Library/Application Support/yafim</code> on macOS, <code>~/.local/share/yafim</code> on Linux, <code>%APPDATA%\yafim\data</code> on Windows</td></tr>
+          <tr><td>Crash reports</td><td>not yet sent or not to be sent, in the <code>reports</code> folder inside the settings folder</td></tr>
+          <tr><td>Caches</td><td>video frames and other previews, to show them faster: <code>~/Library/Caches/yafim</code>, <code>~/.cache/yafim</code> or <code>%LOCALAPPDATA%\yafim</code></td></tr>
+          <tr><td>Passwords</td><td>only those you ask yafim to remember, in your system's own password store: the Keychain on macOS, Credential Manager on Windows, the Secret Service on Linux, never in yafim's files</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Permissions</h2>
+    <p>yafim asks for no special permissions: no accessibility access, no keyboard monitoring, no screen recording, no camera or microphone, no location. It reads and changes the files and folders you open in it, as any file manager does. On macOS, the system itself asks before yafim first opens folders such as Desktop, Documents, Downloads or a removable drive; you can change those answers in System Settings › Privacy &amp; Security.</p>
 
     <h2>Connections you start</h2>
     <p>When you open a server, a network share, a cloud drive or a container — over SSH, FTP, WebDAV, S3, rclone, Docker or Podman — yafim connects from your computer straight to that service, using the details you give it. Nothing passes through the author or any service of yafim's. What those services see is up to them and their own privacy policies.</p>
     <p>The Markdown preview does not load pictures from the web, and yafim opens web links only when you click them, in your own browser.</p>
 
+    <h2>Services involved</h2>
+    <div class="table">
+      <table>
+        <thead><tr><th>Service</th><th>What for</th><th>When</th><th>Where</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://sentry.io/privacy/">Sentry</a></td><td>receiving crash reports</td><td>only a report you agreed to send</td><td>EU (Germany)</td></tr>
+          <tr><td><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></td><td>the update check, downloads, hosting this website</td><td>with the check on; when you download; when you visit</td><td>United States</td></tr>
+          <tr><td><a href="https://developers.google.com/fonts/faq/privacy">Google Fonts</a></td><td>this website's fonts</td><td>when you visit this website</td><td>United States</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Legal bases</h2>
+    <p>Where the EU or UK General Data Protection Regulation applies: crash reports and the update check rely on your consent, which you give in yafim and can withdraw at any time in Settings; withdrawing does not affect what was sent before. Nothing else is processed by the author.</p>
+
+    <h2>How long data is kept, and deleting it</h2>
+    <ul class="list">
+      <li><strong>Crash reports</strong> are kept in Sentry only as long as needed to fix the crash, and no longer than Sentry's retention period of at most 90 days. On your computer, a sent report is deleted at once; one not sent stays in the reports folder until you delete it.</li>
+      <li><strong>The update check</strong> leaves nothing with the author; GitHub keeps its own logs.</li>
+      <li><strong>Everything on your computer</strong> stays until you delete it. Removing the app does not remove its settings, reports and caches: delete the folders listed above to remove them too, and the remembered passwords from your system's password store.</li>
+    </ul>
+
+    <h2>Your rights</h2>
+    <p>Depending on where you live, you may have the right to access, correct or delete personal data about you, to object to or restrict its use, to take it elsewhere, and to withdraw consent. The author does not sell or share personal information, in the sense of the California Consumer Privacy Act or any other law.</p>
+    <p>Crash reports carry no name or account, so the author cannot find yours by who you are; to have one deleted, give its time and yafim's version, or the error it shows. You may also complain to your data protection authority.</p>
+
+    <h2>International transfers</h2>
+    <p>Crash reports stay in the EU. The update check, downloads and this website go through GitHub, and this website's fonts through Google, in the United States; both take part in the EU–U.S. Data Privacy Framework.</p>
+
+    <h2>Security</h2>
+    <ul class="list">
+      <li>Crash reports and the update check travel over encrypted connections (HTTPS).</li>
+      <li>Every release's list of files is signed with the project's own key, and yafim checks the signature and each file's checksum before installing an update, so nothing else can pass for one.</li>
+      <li>Archives are read in a separate, locked-down process, so a damaged or hostile archive cannot reach the rest of your computer through yafim.</li>
+      <li>Remembered passwords live in your system's password store, not in yafim's files.</li>
+    </ul>
+
     <h2>This website</h2>
-    <p>This site is hosted on <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection">GitHub Pages</a>, which keeps its own server logs. The site has no analytics, no cookies and no trackers. Its fonts come from Google Fonts, so your browser asks Google for them; see <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts' privacy notes</a>.</p>
+    <p>This site is hosted on <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection">GitHub Pages</a>, which keeps its own server logs. The site has no analytics, no cookies and no trackers. Its fonts come from Google Fonts, so your browser asks Google for them.</p>
 
     <h2>Children</h2>
-    <p>yafim collects no personal data from anyone, children included.</p>
+    <p>yafim is not directed at children and collects no personal data from anyone, children included.</p>
 
     <h2>Changes to this policy</h2>
-    <p>If what yafim sends ever changes, this page will change first, the date below will move, and the change will be in the release notes of the version that brings it.</p>
+    <p>If what yafim sends ever changes, this page will change first, its version and date will move, and the change will be in the release notes of the version that brings it. A change that needs your consent will ask for it in yafim.</p>
 
     <h2>Contact</h2>
-    <p>Questions about privacy, or a report you'd like deleted: open an issue at <a href="https://github.com/ancane/yafim/issues">github.com/ancane/yafim/issues</a>.</p>
+    <p>Questions about privacy, or a report you'd like deleted: open an issue at <a href="https://github.com/ancane/yafim/issues">github.com/ancane/yafim/issues</a>. Issues are public, so please don't post anything personal there; ask for a private way to continue if you need one.</p>
 
-    <p class="updated">Last updated: November 27, 2026</p>
+    <p class="updated">Last updated: November 28, 2026</p>
   </article>
 </main>
 
