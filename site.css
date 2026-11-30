@@ -1,0 +1,158 @@
+/* yafim's site: its themes and the switch that picks one. Every page links this first.
+
+   Six themes, as in the app: Mint, Amber and Catppuccin (Macchiato dark, Latte light), each
+   from yafim's own schemes. <html data-look="dark|light" data-theme="mint|amber|catppuccin">
+   picks one; theme.js sets both before the page paints. Without JavaScript the page follows
+   the system's look in Mint. */
+
+:root {
+  /* Mint, dark — yafim's default. */
+  --bg:         #0B0F14;
+  --bg-raise:   #10161D;
+  --panel:      #11161D;
+  --panel-2:    #151C25;
+  --border:     #1E2630;
+  --border-2:   #2A3644;
+  --text:       #E6EDF3;
+  --muted:      #8B98A5;
+  --faint:      #7E8D9C;
+  --accent:     #3DDC84;
+  --accent-dim: #1F7A4D;
+  --accent-hi:  #5CE79A;   /* the primary button under the pointer */
+  --on-accent:  #062015;   /* text on the accent */
+  --amber:      #E5B567;
+  --blue:       #6CB6FF;
+  --red:        #FF7B72;
+  --glass:      rgba(21, 28, 37, 0.5);
+  --glass-line: rgba(230, 237, 243, 0.08);
+  --shadow:     rgba(0, 0, 0, 0.45);
+  --shadow-lg:  rgba(0, 0, 0, 0.6);
+  --orb:        0.14;
+  color-scheme: dark;
+}
+
+/* Mint, light: the system's look when JavaScript is off, or picked. */
+@media (prefers-color-scheme: light) {
+  :root:not([data-look]) {
+    --bg: #F6F8FA; --bg-raise: #EEF1F4; --panel: #FFFFFF; --panel-2: #F3F5F8;
+    --border: #DFE4EA; --border-2: #C9D1DA;
+    --text: #1A2129; --muted: #56616D; --faint: #5F6A76;
+    --accent: #12804A; --accent-dim: #8FCFAC; --accent-hi: #0F6E3F; --on-accent: #FFFFFF;
+    --amber: #A85D00; --blue: #1558B8; --red: #C62828;
+    --glass: rgba(255, 255, 255, 0.6); --glass-line: rgba(26, 33, 41, 0.1);
+    --shadow: rgba(26, 33, 41, 0.12); --shadow-lg: rgba(26, 33, 41, 0.18); --orb: 0.12;
+    color-scheme: light;
+  }
+}
+:root[data-look="light"][data-theme="mint"] {
+  --bg: #F6F8FA; --bg-raise: #EEF1F4; --panel: #FFFFFF; --panel-2: #F3F5F8;
+  --border: #DFE4EA; --border-2: #C9D1DA;
+  --text: #1A2129; --muted: #56616D; --faint: #5F6A76;
+  --accent: #12804A; --accent-dim: #8FCFAC; --accent-hi: #0F6E3F; --on-accent: #FFFFFF;
+  --amber: #A85D00; --blue: #1558B8; --red: #C62828;
+  --glass: rgba(255, 255, 255, 0.6); --glass-line: rgba(26, 33, 41, 0.1);
+  --shadow: rgba(26, 33, 41, 0.12); --shadow-lg: rgba(26, 33, 41, 0.18); --orb: 0.12;
+  color-scheme: light;
+}
+
+/* Amber, dark: deep navy with an amber accent. */
+:root[data-look="dark"][data-theme="amber"] {
+  --bg: #0F121A; --bg-raise: #141722; --panel: #151823; --panel-2: #1D212B;
+  --border: #262B38; --border-2: #333A4A;
+  --text: #ECF1F9; --muted: #9AA7BC; --faint: #8A95A8;
+  --accent: #F5A83C; --accent-dim: #8A5A17; --accent-hi: #FFBE63; --on-accent: #2A1700;
+  --amber: #FF9F43; --blue: #6EA8FE; --red: #FF6B6B;
+  --glass: rgba(29, 33, 43, 0.5); --glass-line: rgba(236, 241, 249, 0.08);
+  --shadow: rgba(0, 0, 0, 0.45); --shadow-lg: rgba(0, 0, 0, 0.6); --orb: 0.14;
+  color-scheme: dark;
+}
+/* Amber, light: warm paper with a deep amber accent. */
+:root[data-look="light"][data-theme="amber"] {
+  --bg: #FAF8F4; --bg-raise: #F6F3EE; --panel: #FFFFFF; --panel-2: #F3EFE8;
+  --border: #E9E3D8; --border-2: #D8CFC0;
+  --text: #1C1F26; --muted: #5B6270; --faint: #626A78;
+  --accent: #9A5A00; --accent-dim: #E2BE85; --accent-hi: #7F4A00; --on-accent: #FFFFFF;
+  --amber: #A85D00; --blue: #1558B8; --red: #C62828;
+  --glass: rgba(255, 255, 255, 0.6); --glass-line: rgba(28, 31, 38, 0.1);
+  --shadow: rgba(28, 31, 38, 0.12); --shadow-lg: rgba(28, 31, 38, 0.18); --orb: 0.12;
+  color-scheme: light;
+}
+
+/* Catppuccin Macchiato, dark. */
+:root[data-look="dark"][data-theme="catppuccin"] {
+  --bg: #181926; --bg-raise: #1E2030; --panel: #24273A; --panel-2: #363A4F;
+  --border: #363A4F; --border-2: #494D64;
+  --text: #CAD3F5; --muted: #A5ADCB; --faint: #939AB7;
+  --accent: #8AADF4; --accent-dim: #4F6596; --accent-hi: #A6C0F7; --on-accent: #181926;
+  --amber: #EED49F; --blue: #91D7E3; --red: #ED8796;
+  --glass: rgba(36, 39, 58, 0.5); --glass-line: rgba(202, 211, 245, 0.08);
+  --shadow: rgba(0, 0, 0, 0.45); --shadow-lg: rgba(0, 0, 0, 0.6); --orb: 0.14;
+  color-scheme: dark;
+}
+/* Catppuccin Latte, light. */
+:root[data-look="light"][data-theme="catppuccin"] {
+  --bg: #EFF1F5; --bg-raise: #E6E9EF; --panel: #F5F6F9; --panel-2: #E6E9EF;
+  --border: #CCD0DA; --border-2: #BCC0CC;
+  --text: #4C4F69; --muted: #5C5F77; --faint: #6C6F85;
+  --accent: #1E66F5; --accent-dim: #9DB9F5; --accent-hi: #1554D1; --on-accent: #FFFFFF;
+  --amber: #C46B0B; --blue: #1E66F5; --red: #D20F39;
+  --glass: rgba(239, 241, 245, 0.6); --glass-line: rgba(76, 79, 105, 0.12);
+  --shadow: rgba(76, 79, 105, 0.14); --shadow-lg: rgba(76, 79, 105, 0.2); --orb: 0.12;
+  color-scheme: light;
+}
+
+/* Type and shape, the same in every theme; tints of the accent, whatever the theme. */
+:root {
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --radius: 10px;
+  --accent-10: color-mix(in srgb, var(--accent) 10%, transparent);
+  --accent-18: color-mix(in srgb, var(--accent) 18%, transparent);
+  --accent-25: color-mix(in srgb, var(--accent) 25%, transparent);
+  --accent-glow: color-mix(in srgb, var(--accent) 80%, transparent);
+  --nav-bg: color-mix(in srgb, var(--bg) 85%, transparent);
+}
+
+/* ── The switch: a light/dark button and a theme menu, in every page's nav ── */
+.theme-ctl { display: flex; align-items: center; gap: 6px; }
+.look-btn {
+  display: inline-grid; place-items: center;
+  width: 40px; height: 40px; border-radius: 8px;
+  background: transparent; color: var(--muted);
+  border: 1px solid var(--border-2); cursor: pointer;
+  transition: color 200ms ease, border-color 200ms ease;
+}
+.look-btn:hover { color: var(--text); border-color: var(--muted); }
+.look-btn svg { width: 18px; height: 18px; }
+/* The button shows what it switches to: a sun while dark, a moon while light. */
+.look-btn .moon { display: none; }
+:root[data-look="light"] .look-btn .sun { display: none; }
+:root[data-look="light"] .look-btn .moon { display: block; }
+.theme-pick {
+  appearance: none; -webkit-appearance: none;
+  height: 40px; padding: 0 30px 0 12px; border-radius: 8px;
+  font-family: var(--mono); font-size: 12.5px; color: var(--text);
+  background-color: var(--panel);
+  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+                    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: calc(100% - 16px) 17px, calc(100% - 11px) 17px;
+  background-size: 5px 5px; background-repeat: no-repeat;
+  border: 1px solid var(--border-2); cursor: pointer;
+}
+.theme-pick:hover { border-color: var(--muted); }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+/* A phone: the switch takes as little of the bar as it can. */
+@media (max-width: 520px) {
+  .theme-ctl { gap: 4px; }
+  .look-btn { width: 36px; height: 36px; }
+  .theme-pick {
+    height: 36px; max-width: 108px; padding: 0 24px 0 8px; font-size: 11.5px;
+    text-overflow: ellipsis; background-position: calc(100% - 13px) 15px, calc(100% - 8px) 15px;
+  }
+}
+
+/* Without JavaScript the switch can't work: it isn't shown. */
+:root:not([data-look]) .theme-ctl { display: none; }
