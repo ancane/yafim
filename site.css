@@ -128,18 +128,46 @@
 .look-btn .moon { display: none; }
 :root[data-look="light"] .look-btn .sun { display: none; }
 :root[data-look="light"] .look-btn .moon { display: block; }
-.theme-pick {
-  appearance: none; -webkit-appearance: none;
-  height: 40px; padding: 0 30px 0 12px; border-radius: 8px;
+/* The theme menu: a button with the theme's name, and a list in the site's own style. */
+.theme-menu { position: relative; }
+.theme-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  height: 40px; padding: 0 10px 0 12px; border-radius: 8px;
   font-family: var(--mono); font-size: 12.5px; color: var(--text);
-  background-color: var(--panel);
-  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%),
-                    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
-  background-position: calc(100% - 16px) 17px, calc(100% - 11px) 17px;
-  background-size: 5px 5px; background-repeat: no-repeat;
-  border: 1px solid var(--border-2); cursor: pointer;
+  background: var(--panel); border: 1px solid var(--border-2); cursor: pointer;
+  transition: border-color 200ms ease;
 }
-.theme-pick:hover { border-color: var(--muted); }
+.theme-btn:hover, .theme-btn[aria-expanded="true"] { border-color: var(--muted); }
+.theme-btn .chev { width: 14px; height: 14px; color: var(--muted); transition: transform 150ms ease; }
+.theme-btn[aria-expanded="true"] .chev { transform: rotate(180deg); }
+.theme-list {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 70;
+  min-width: 168px; padding: 6px; list-style: none;
+  background: var(--panel); border: 1px solid var(--border-2); border-radius: 10px;
+  box-shadow: 0 16px 40px var(--shadow);
+}
+.theme-list[hidden] { display: none; }
+.theme-list li {
+  display: flex; align-items: center; gap: 10px;
+  min-height: 36px; padding: 0 10px; border-radius: 6px;
+  font-family: var(--mono); font-size: 13px; color: var(--text);
+  cursor: pointer; user-select: none;
+}
+.theme-list li.active { background: var(--panel-2); }
+.theme-list li[aria-selected="true"] { color: var(--accent); }
+/* Each theme's accent in the current look, as a small swatch. */
+.theme-list .sw {
+  flex: none; width: 12px; height: 12px; border-radius: 50%;
+  box-shadow: inset 0 0 0 1px var(--glass-line);
+}
+.sw-mint { background: #3DDC84; }
+.sw-amber { background: #F5A83C; }
+.sw-catppuccin { background: #8AADF4; }
+:root[data-look="light"] .sw-mint { background: #12804A; }
+:root[data-look="light"] .sw-amber { background: #9A5A00; }
+:root[data-look="light"] .sw-catppuccin { background: #1E66F5; }
+.theme-list .tick { margin-left: auto; width: 14px; height: 14px; visibility: hidden; }
+.theme-list li[aria-selected="true"] .tick { visibility: visible; }
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
@@ -148,10 +176,7 @@
 @media (max-width: 520px) {
   .theme-ctl { gap: 4px; }
   .look-btn { width: 36px; height: 36px; }
-  .theme-pick {
-    height: 36px; max-width: 108px; padding: 0 24px 0 8px; font-size: 11.5px;
-    text-overflow: ellipsis; background-position: calc(100% - 13px) 15px, calc(100% - 8px) 15px;
-  }
+  .theme-btn { height: 36px; padding: 0 8px 0 10px; gap: 6px; font-size: 12px; }
 }
 
 /* Without JavaScript the switch can't work: it isn't shown. */
