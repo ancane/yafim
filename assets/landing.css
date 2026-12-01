@@ -1,4 +1,4 @@
-/* yafim's site: the landing and features pages. Colours come from site.css. */
+/* yafim's site: the landing and features pages. Colours come from assets/site.css. */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
