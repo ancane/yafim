@@ -179,5 +179,20 @@
   .theme-btn { height: 36px; padding: 0 8px 0 10px; gap: 6px; font-size: 12px; }
 }
 
+/* The landing page's picture, one per theme: only the current theme's shows, and a hidden one
+   (loading="lazy", display: none) is never fetched. */
+.hero-pic { display: none; }
+:root:not([data-look]) .hero-mint-dark { display: block; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-look]) .hero-mint-dark { display: none; }
+  :root:not([data-look]) .hero-mint-light { display: block; }
+}
+:root[data-look="dark"][data-theme="mint"] .hero-mint-dark,
+:root[data-look="light"][data-theme="mint"] .hero-mint-light,
+:root[data-look="dark"][data-theme="amber"] .hero-amber-dark,
+:root[data-look="light"][data-theme="amber"] .hero-amber-light,
+:root[data-look="dark"][data-theme="catppuccin"] .hero-catppuccin-dark,
+:root[data-look="light"][data-theme="catppuccin"] .hero-catppuccin-light { display: block; }
+
 /* Without JavaScript the switch can't work: it isn't shown. */
 :root:not([data-look]) .theme-ctl { display: none; }
