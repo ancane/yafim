@@ -57,7 +57,7 @@ repository.
 
 ## Keys
 
-F1 opens the complete key reference inside the app. The everyday ones, as on a Mac (Ctrl in
+F1 opens Help on the website (`help/`), and Options › Key bindings… lists every key. The everyday ones, as on a Mac (Ctrl in
 place of ⌘ on Linux and Windows):
 
 | | |
@@ -78,8 +78,9 @@ Found a bug or missing something? Open an [issue](https://github.com/ancane/yafi
 
 ## This repository
 
-It holds yafim's releases and its website: `index.html` and the pictures in `img/`, taken from
-the real app by its test suite. The app's source is developed in a separate repository. To look
+It holds yafim's releases and its website: `index.html`, the pictures in `img/`, taken from the
+real app by its test suite, and the help in `help/`, written from the app's source (edit it there,
+not here). The app's source is developed in a separate repository. To look
 at the website locally:
 
 ```sh

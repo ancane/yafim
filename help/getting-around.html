@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Written from help/ in yafim's source by `write_help`: change it there, not here. -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting around — yafim help</title>
+<meta name="description" content="Two panels show two folders; the active one has the coloured path and the cursor bar, the other is slightly tinted. Tab switches panels.">
+<meta name="theme-color" content="#0B0F14">
+<script src="../assets/theme.js"></script>
+<script src="../assets/help.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/landing.css">
+<link rel="stylesheet" href="../assets/help.css">
+</head>
+<body class="help-page topic">
+<a class="skip" href="#text">Skip to the text</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../" aria-label="yafim home"><span class="dot" aria-hidden="true"></span>yafim</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="../features.html" class="act narrow-off">features</a>
+      <a href="./" class="act" aria-current="true">help</a>
+      <div class="theme-ctl">
+        <button class="look-btn" type="button" aria-label="Switch the look"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <div class="theme-menu">
+          <button class="theme-btn" id="theme-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-list"><span class="sr-only">Theme: </span><span class="theme-name">Mint</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <ul class="theme-list" id="theme-list" role="listbox" aria-label="Theme" tabindex="-1" hidden>
+            <li role="option" id="theme-opt-mint" data-value="mint" aria-selected="true"><span class="sw sw-mint" aria-hidden="true"></span>Mint<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+            <li role="option" id="theme-opt-amber" data-value="amber" aria-selected="false"><span class="sw sw-amber" aria-hidden="true"></span>Amber<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+            <li role="option" id="theme-opt-catppuccin" data-value="catppuccin" aria-selected="false"><span class="sw sw-catppuccin" aria-hidden="true"></span>Catppuccin<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+          </ul>
+        </div>
+      </div>
+      <a class="btn btn-primary narrow-off" href="https://github.com/ancane/yafim/releases/latest">Download</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap help">
+  <aside class="side">
+    <div class="find">
+      <label class="sr-only" for="help-find">Search help</label>
+      <input id="help-find" type="search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-controls="help-topics">
+      <kbd aria-hidden="true">/</kbd>
+    </div>
+    <p class="found" role="status"></p>
+    <nav aria-label="Help topics">
+      <ul id="help-topics">
+        <li><a href="getting-around.html" aria-current="page">Getting around</a></li>
+        <li><a href="marking-files.html">Marking files</a></li>
+        <li><a href="copy-move-and-conflicts.html">Copy, move and conflicts</a></li>
+        <li><a href="replace-in-files.html">Replace in files</a></li>
+        <li><a href="checksums.html">Checksums</a></li>
+        <li><a href="disk-usage.html">Disk usage</a></li>
+        <li><a href="duplicates-and-large-files.html">Duplicates and large files</a></li>
+        <li><a href="synchronize-and-compare-files.html">Synchronize and compare files</a></li>
+        <li><a href="git.html">Git: stage, commit, pull, push</a></li>
+        <li><a href="git-view.html">Git view</a></li>
+        <li><a href="resolve-merge-conflicts.html">Resolve merge conflicts</a></li>
+        <li><a href="multi-rename.html">Multi-rename</a></li>
+        <li><a href="trash-and-deleting.html">Trash and deleting</a></li>
+        <li><a href="find-and-panelize.html">Find and Panelize</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="quick-folders.html">Quick folders</a></li>
+        <li><a href="tabs.html">Tabs</a></li>
+        <li><a href="views-per-folder.html">Views per folder</a></li>
+        <li><a href="folders-you-use.html">Folders you use</a></li>
+        <li><a href="folder-history.html">Folder history</a></li>
+        <li><a href="remote-folders.html">Remote folders: SSH, FTP and shares</a></li>
+        <li><a href="views.html">Views</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="drag-and-drop.html">Drag and drop</a></li>
+        <li><a href="folder-sizes.html">Folder sizes</a></li>
+        <li><a href="context-menu.html">Context menu</a></li>
+        <li><a href="permissions-and-links.html">Permissions and links</a></li>
+        <li><a href="appearance-and-themes.html">Appearance and themes</a></li>
+        <li><a href="colour-rules-and-theme-files.html">Colour rules and theme files</a></li>
+        <li><a href="command-palette.html">Command palette</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="key-bindings.html">Key bindings</a></li>
+        <li><a href="editor.html">Editor</a></li>
+        <li><a href="terminal.html">Terminal</a></li>
+        <li><a href="terminal-file-links.html">Terminal file links</a></li>
+        <li><a href="user-menu.html">User menu</a></li>
+        <li><a href="viewer.html">Viewer</a></li>
+        <li><a href="quick-view.html">Quick view</a></li>
+        <li><a href="folder-tree.html">Folder tree</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="crash-reports.html">Crash reports</a></li>
+        <li><a href="quick-look.html">Quick Look</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main id="text" tabindex="-1">
+    <p class="kicker"><a href="./">// help</a></p>
+    <h1>Getting around</h1>
+    <div class="about">
+      <div class="os" role="group" aria-label="Keys for">
+        <button type="button" data-os="mac">Mac</button><button type="button" data-os="pc">Linux and Windows</button>
+      </div>
+      <p>The keys yafim starts with. Yours are in Options › Key bindings…</p>
+    </div>
+<ul class="on-page" aria-label="On this page">
+  <li><a href="#moving-in-a-panel">Moving in a panel</a></li>
+  <li><a href="#go-to-folder-and-flat-view">Go to folder and flat view</a></li>
+  <li><a href="#drives-folders-and-history">Drives, folders and history</a></li>
+  <li><a href="#menus-and-bars">Menus and bars</a></li>
+  <li><a href="#what-a-panel-shows">What a panel shows</a></li>
+  <li><a href="#windows">Windows</a></li>
+  <li><a href="#windows-as-tabs">Windows as tabs</a></li>
+  <li><a href="#what-each-window-keeps">What each window keeps</a></li>
+  <li><a href="#a-theme-for-one-window">A theme for one window</a></li>
+  <li><a href="#layouts">Layouts</a></li>
+</ul>
+<p>Two panels show two folders; the active one has the coloured path and the cursor bar, the other is slightly tinted. <kbd class="mac">⇥</kbd><span class="both"> | </span><kbd class="pc">Tab</kbd> switches panels.</p>
+<p>The first time yafim starts, a Welcome card at the bottom right offers the look and the language, then a page each for the terminal, hiding the bars, the gallery, the search box, quick folders, Switch drive, the Wide panel and Connect to server. Show me does each, and each ticks when you use it. Help › Welcome tour opens it again.</p>
+<h2 id="moving-in-a-panel">Moving in a panel</h2>
+<p><kbd>Enter</kbd> opens a folder, or a file in its default app. <kbd class="mac">⌫</kbd><span class="both"> | </span><kbd class="pc">Backspace</kbd>, or <kbd>Enter</kbd> on “..”, goes up and puts the cursor back on the folder you came from. With arrow-keys motion on (Settings), <kbd class="mac">←</kbd><span class="both"> | </span><kbd class="pc">Left</kbd> and <kbd class="mac">→</kbd><span class="both"> | </span><kbd class="pc">Right</kbd> also go up and into folders; <kbd class="mac">→</kbd><span class="both"> | </span><kbd class="pc">Right</kbd> on “..” moves to the first item. With Settings › Panel cursor wraps around (on by default), Up on the first row goes to the last and Down on the last goes back to the first.</p>
+<p>Start typing to jump to a name containing the text (quick search); Down and Up go to the next and previous match, and <kbd>Escape</kbd> ends it (so does <kbd>Backspace</kbd> once nothing is left to delete). With Settings › Typing filters the panel, or <kbd class="mac">⌃T</kbd><span class="both"> | </span><kbd class="pc">Alt+T</kbd> at any time, typing filters instead: only the names matching the letters, in order with gaps (“fl2” keeps file2.txt), are shown, and <kbd>Escape</kbd> (or <kbd>Backspace</kbd> on an empty filter) shows all again.</p>
+<p><kbd class="mac">⌘K</kbd><span class="both"> | </span><kbd class="pc">Ctrl+K</kbd> opens the search box: a few letters find the folders you use, the files below this folder (“thv” finds theme_view.rs), your servers and every command, in one list, best first, each with its icon. <kbd>Enter</kbd> takes the panel to a folder or to a file (the cursor on it), connects to a server, or runs a command. More under Command palette.</p>
+<h2 id="go-to-folder-and-flat-view">Go to folder and flat view</h2>
+<p>Go to folder takes you to a folder by its path. <kbd class="mac">⇧⌘G</kbd><span class="both"> | </span><kbd class="pc">Ctrl+L</kbd>, or a click on the empty part of the path bar, opens it on this folder's path, all selected: type on after it (<kbd>→</kbd> or End first) or type words over it, which go on in the search box. Typing / or ~ in a panel, or in the search box, starts a path.</p>
+<p>A path — absolute, from ~ (home), from this folder with ./ or ../, or anything with a / in it — lists the folders and files of what you type; Tab completes, <kbd>↑</kbd> <kbd>↓</kbd> choose, and <kbd>Enter</kbd> goes there (for a file, to its folder with the cursor on it).</p>
+<p><kbd class="mac">⌃B</kbd><span class="both"> | </span><kbd class="pc">Ctrl+B</kbd> (View › Flat view) shows every file below this folder in one list, each by its path (src/ui/view.rs): sort by size for the biggest anywhere in the tree, or by date for the newest; mark files from many folders and copy, move or delete them at once. The folders in Settings › Folders to skip (.git, node_modules, target at first) are left out. Reading a big tree shows its progress; <kbd>Esc</kbd> stops it. <kbd class="mac">⌃B</kbd><span class="both"> | </span><kbd class="pc">Ctrl+B</kbd> again goes back to the folder.</p>
+<p>Shortcuts work on any keyboard layout: on a Ukrainian or other non-Latin one, a key counts by its place, so the key marked Q closes the viewer even when it types й.</p>
+<h2 id="drives-folders-and-history">Drives, folders and history</h2>
+<p>Click a part of the path to go there. <kbd class="mac">⌘D</kbd><span class="mac"> / </span><kbd class="mac">⇧⌘D</kbd><span class="both"> | </span><kbd class="pc">Ctrl+S</kbd>, or the drive button (View › Icons › Show drive button), switches the panel to another drive or volume (on a Mac <kbd>⌘D</kbd> the active panel, <kbd>⇧⌘D</kbd> the other one; <kbd class="mac">⌥F1</kbd><span class="both"> | </span><kbd class="pc">Alt+F1</kbd> and <kbd class="mac">⌥F2</kbd><span class="both"> | </span><kbd class="pc">Alt+F2</kbd> pick the left or right panel). The keyboard stays in its panel. It lists one place per row, its icon saying what it is, with its free space on the right, in two tabs: Drives — home, the drives, network shares and containers — and Network — saved servers (with their own pictures, as in Connect to server) and cloud drives; <kbd>←</kbd> <kbd>→</kbd> go between them, and it opens on the tab of the place the panel is in. Its places are numbered 1…9 in each tab, and the digit opens one, as in Quick folders. The wheel scrolls the list without moving the highlight. Places that cannot be opened (Podman or Docker not running) come last, dimmed, saying how to start them. ⏏ on a drive there, or E or <kbd class="mac">⌘E</kbd><span class="both"> | </span><kbd class="pc">Ctrl+E</kbd> on the highlighted one, ejects it, and <kbd class="mac">⌘E</kbd><span class="both"> | </span><kbd class="pc">Ctrl+E</kbd> in a panel (File › Eject drive) ejects the drive that panel is on: USB sticks, cards, disk images and network shares. Panels on it go to the home folder first; a copy to it or the terminal in a folder on it keeps it, and a disk with other volumes asks before they all go. <kbd class="mac">⌘.</kbd><span class="mac"> or </span><kbd class="mac">⌃H</kbd><span class="both"> | </span><kbd class="pc">Ctrl+H</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+.</kbd> shows hidden files in the active panel, <kbd class="mac">⌘R</kbd><span class="mac"> or </span><kbd class="mac">⌃R</kbd><span class="both"> | </span><kbd class="pc">Ctrl+R</kbd> reloads a panel (a short sweep under the path shows it happened) and <kbd class="mac">⌘U</kbd><span class="mac"> or </span><kbd class="mac">⌃U</kbd><span class="both"> | </span><kbd class="pc">Ctrl+U</kbd> swaps them, with their tabs, what each shows and a quick view or folder tree beside them. <kbd class="mac">⌥I</kbd><span class="both"> | </span><kbd class="pc">Alt+I</kbd> shows this folder in the other panel too, and <kbd class="mac">⌥O</kbd><span class="both"> | </span><kbd class="pc">Alt+O</kbd> opens the folder under the cursor there (on “..” or a file, this folder, with the cursor on that file). <kbd class="mac">⌘←</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Left</kbd><span class="pc"> or </span><kbd class="pc">Alt+Left</kbd> and <kbd class="mac">⌘→</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Right</kbd><span class="pc"> or </span><kbd class="pc">Alt+Right</kbd> step through the folders you visited; see Folder history.</p>
+<p>Operations act on the marked items, or on the cursor item when nothing is marked; the dialogs say which.</p>
+<h2 id="menus-and-bars">Menus and bars</h2>
+<p><kbd>F9</kbd> opens the command palette on this panel's tab: every menu's commands, a tab per menu (see Command palette). In the menu bar, a click opens a menu; <kbd class="mac">⌥⌘M</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+M</kbd> opens the menu of the panel the keyboard is on without the mouse, the terminal's menu while the terminal is shown; then pointing at another title or <kbd>←</kbd> / <kbd>→</kbd> switches menus, and a click outside or <kbd>Esc</kbd> closes it. A row with › opens a submenu beside it when you point at it, or with <kbd>→</kbd> or <kbd>Enter</kbd>; <kbd>←</kbd> or <kbd>Esc</kbd> closes it again. While a menu is open, <kbd>↑</kbd> / <kbd>↓</kbd> step over its rows and a letter jumps to the next row whose name starts with it, cycling; a letter inside a submenu moves inside it. <kbd class="mac">⌥F9</kbd><span class="mac"> or </span><kbd class="mac">⌥⌘9</kbd><span class="both"> | </span><kbd class="pc">Alt+F9</kbd> (or View › Bars › Show menu bar) hides the menu bar for more room, and shows it again; <kbd class="mac">⌥F10</kbd><span class="mac"> or </span><kbd class="mac">⌥⌘0</kbd><span class="both"> | </span><kbd class="pc">Alt+F10</kbd> (or View › Bars › Show function-key bar) does the same for the function-key bar, and <kbd class="mac">⌘B</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+B</kbd> hides both at once (again: shows both). At the right of the title bar on a Mac are buttons for what is used most: New tab, Search, Quick view, Connect to server, Terminal and Settings, and over the terminal Split right and Split down first. One is lit while its thing is on, and dimmed where it does nothing. View › Bars › Show title bar buttons hides them. On Linux and Windows View › Bars › Show top bar puts them in a row under the menu bar, with the window's tabs (off at first). These keys work the same in the viewer, the editor, the quick view, the gallery and the other screens over the panels.</p>
+<h2 id="what-a-panel-shows">What a panel shows</h2>
+<p>Each panel shows what you choose for it: Left › Show and Right › Show hold Hidden files, Modified time (the Modified column), Created time, Type (by extension: PDF, JPEG, Folder), Tags (their names; the dots after the name move there), Date taken, Dimensions, Duration, Artist and Album (read from the files themselves in the background, on this computer only, and kept for the session; a panel sorted by one of them shows a folder in that order once the values are in, &quot;Sorting by dimensions…&quot; in its status line while they come), Permissions (the Mode column, -rwxr-xr-x as ls -l writes it) and Git status, then what goes in front of the names: File icons, Plain markers (› folders, ▪ files, ✔ marked) or No icon column, the names then starting at the edge. For that panel and every tab in it. A panel too narrow for them leaves out Album, Artist, Dimensions, Duration, Taken, Tags, Created, Type, Mode, then Modified, so the names stay readable; they come back when it is wider. A click on a column's name sorts by it, again the other way; text sorts in natural order (file2 before file10), letter case aside unless Settings › Panels › Case-sensitive sorting puts capitals first; Left › Sort and the right-click menu of the column names have every sort. Servers and archives do not tell when a file was created; items without a creation time or a tag sort last.</p>
+<p>Git status adds a Git column in folders of a git repository: M modified, A added, R renamed, ? untracked, ! conflicted; green when the change is staged, amber when it is not (or only partly). A folder with changes inside shows ●; ignored files are dim; the path bar ends with the branch and ↑↓ commits ahead of and behind its upstream. Hover a letter for its meaning. No git needs to be installed.</p>
+<h2 id="windows">Windows</h2>
+<p><kbd class="mac">⌘N</kbd><span class="both"> | </span><kbd class="pc">Ctrl+N</kbd> (Window › New window; on a Mac also the Dock menu) opens another window in the same folders; with the terminal open, the new window starts with its terminal in the same folder too, one tab per panel. It opens a little down and right of this one, made just small enough to stay on the screen; Settings › New windows open offset off puts it right over this one, at the same size. On a Mac with several Spaces (Mission Control desktops) it opens on the one you are looking at, and each window stays on the Space it opened on; asking for a window that lives on another one — a new tab of it, the Dock's window list, the Window menu, <kbd>⌘`</kbd> — takes you to its Space. Each window works on its own; all are one yafim, with one Dock icon on a Mac, whose menu lists the windows (the current one checked; a click brings one to the front, a tab of a merged window too), and starting yafim again while it runs opens a window in it. <kbd class="mac">⇧⌘W</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+W</kbd> (or <kbd class="mac">⌘W</kbd><span class="both"> | </span><kbd class="pc">Ctrl+W</kbd> on a panel's last tab, or the window's close button) closes this window, asking first if something runs in it; the last window asks “Quit yafim?” too, since closing it quits. <kbd class="mac">F10</kbd><span class="mac"> or </span><kbd class="mac">⌘Q</kbd><span class="both"> | </span><kbd class="pc">F10</kbd> quits yafim with all its windows, after asking once (Options › Confirm quit turns the question off; it still asks when something would be lost). The next launch starts where the last window closed was.</p>
+<p><kbd class="mac">⌘`</kbd><span class="both"> | </span><kbd class="pc">Ctrl+`</kbd> brings the next yafim window to the front, by number, and <kbd class="mac">⇧⌘`</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+`</kbd> the one before: every window, a tab of another window too, which is then shown there. <kbd class="mac">⌃⌘1 … ⌃⌘9</kbd><span class="both"> | </span><kbd class="pc">Alt+1 … Alt+9</kbd> brings the window with that number to the front, the number on its tab or before its title and beside it in the Window menu (in the terminal on Linux and Windows, <kbd>Alt+1…9</kbd> stay with the shell). The Window menu lists every window by its folders, long names shortened (point at one for the whole). Each window's title names its folder.</p>
+<h2 id="windows-as-tabs">Windows as tabs</h2>
+<p>Window › Merge all windows gathers every window into this one as tabs: they share its place and size, one shown at a time, and the tabs at the top left (in the title strip on a Mac, under the menu bar elsewhere) show each window's number and name or folder. A window alone has its one tab there on a Mac, and dragging it moves the window. The + at the right opens a new tab. Click a tab, or use <kbd class="mac">⌘`</kbd><span class="both"> | </span><kbd class="pc">Ctrl+`</kbd>, to show that window in the same place. Each tab is still a window of its own: its terminal, operations and editor go on while another is shown, nothing restarts. <kbd class="mac">⌘N</kbd><span class="both"> | </span><kbd class="pc">Ctrl+N</kbd> opens a window of its own, or a new tab with Settings › Open new windows as tabs on; <kbd class="mac">⇧⌘N</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+N</kbd> always does the opposite, whether or not the window has tabs (on a Mac the Dock menu has it too, as New Separate Window or New Window as Tab). Window › Move to new window (or a right-click on the shown tab) takes this window out again; closing it shows the next tab. A tab can also be dragged: dropped on another yafim window it joins that window (which is outlined while the tab is over it), dropped anywhere else it becomes a window of its own there; <kbd>Esc</kbd> while dragging gives it up. Empty parts of the title strip still move the window. Pointing at a tab, with two or more, shows a × at its right: it closes that tab, as <kbd class="mac">⇧⌘W</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+W</kbd> does for the one shown, which stays shown when another is closed. The window's close button (or Window › Close all tabs) closes the whole window, all its tabs, asking once (Settings › Confirm closing several windows; off, it asks only when something would stop or be lost); Window › Reopen window brings it back whole. Quitting and starting again brings the tabs back.</p>
+<p>Each window has a number, the lowest one free, and a window left alone is 1 again; tabs stand in the order of their numbers, and the Window menu lists them so. While two or more windows are open, the number shows in the Window menu and on its tab where a window has several, and on Linux and Windows on its taskbar icon (there in a colour of its own). Window › Current › Name this window… gives it a name, such as Work, shown in the title and the Window menu.</p>
+<h2 id="what-each-window-keeps">What each window keeps</h2>
+<p>Each window keeps its own folders, columns, bars, size and place. After quitting, every window comes back as it was, with its number and name. A window closed while others stay open can be brought back with Window › Reopen window, or <kbd class="mac">⇧⌘T</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+T</kbd> once no closed tab is left to reopen; the last ten are kept. The theme, text size, Options and the like belong to the whole app: a change in one window shows in all of them.</p>
+<h2 id="a-theme-for-one-window">A theme for one window</h2>
+<p>Window › Current › Theme for this window… gives a window a look of its own: a theme, System, Light or Dark, and how see-through its terminal and panels are and how strong the blur, for it and every tab in it, so it stands out among the others and in Mission Control. It opens Appearance on This window: the cards and the switch then set this window's, and the first card, Same as every window, gives it back to the app's. Below the cards, This window lists only the opacities and the blur: moving one gives the window its own, and a Use every window’s button under them, there only then, gives them back. A new tab, or one dragged in, takes the window's look; a tab torn off into a window of its own keeps it; the look is kept after quitting, in layouts and when a window is reopened. A theme, look, opacity or blur picked on Every window is every open window's: windows with their own drop it, after Appearance asks once — Apply to every window, or Keep their own to change only the windows that follow every window. The rest of Appearance stays every window's and is not shown on This window.</p>
+<h2 id="layouts">Layouts</h2>
+<p>Window › Current › Save layout… keeps this window under a name: its folders, columns, bars, size and place, its tabs, and its terminal with its panes. Window › Current › Layouts… lists them: open one as a new window, or Use here to turn this window into it. Window › Current › Reset window layout puts the look back as at first (the folders stay), and Options › Reset all settings… does the same for the theme, text size and Options in every window, keeping quick folders, history, servers, the user menu and keys.</p>
+    <p class="version">Describes yafim 0.199.0.</p>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span>yafim — Yet Another File Manager · Rust + egui</span>
+    <nav class="flinks" aria-label="Footer">
+      <a href="../features.html">features</a>
+      <a href="./" aria-current="page">help</a>
+      <a href="../privacy.html">privacy</a>
+      <a href="../terms.html">terms</a>
+      <a href="https://github.com/ancane/yafim">github</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

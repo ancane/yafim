@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Written from help/ in yafim's source by `write_help`: change it there, not here. -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — yafim help</title>
+<meta name="description" content="Ctrl+G (View › Gallery, or the path bar's button) shows the panel's items one at a time, as big as the window allows, starting with the one under the…">
+<meta name="theme-color" content="#0B0F14">
+<script src="../assets/theme.js"></script>
+<script src="../assets/help.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/landing.css">
+<link rel="stylesheet" href="../assets/help.css">
+</head>
+<body class="help-page topic">
+<a class="skip" href="#text">Skip to the text</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../" aria-label="yafim home"><span class="dot" aria-hidden="true"></span>yafim</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="../features.html" class="act narrow-off">features</a>
+      <a href="./" class="act" aria-current="true">help</a>
+      <div class="theme-ctl">
+        <button class="look-btn" type="button" aria-label="Switch the look"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <div class="theme-menu">
+          <button class="theme-btn" id="theme-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-list"><span class="sr-only">Theme: </span><span class="theme-name">Mint</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <ul class="theme-list" id="theme-list" role="listbox" aria-label="Theme" tabindex="-1" hidden>
+            <li role="option" id="theme-opt-mint" data-value="mint" aria-selected="true"><span class="sw sw-mint" aria-hidden="true"></span>Mint<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+            <li role="option" id="theme-opt-amber" data-value="amber" aria-selected="false"><span class="sw sw-amber" aria-hidden="true"></span>Amber<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+            <li role="option" id="theme-opt-catppuccin" data-value="catppuccin" aria-selected="false"><span class="sw sw-catppuccin" aria-hidden="true"></span>Catppuccin<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+          </ul>
+        </div>
+      </div>
+      <a class="btn btn-primary narrow-off" href="https://github.com/ancane/yafim/releases/latest">Download</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap help">
+  <aside class="side">
+    <div class="find">
+      <label class="sr-only" for="help-find">Search help</label>
+      <input id="help-find" type="search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-controls="help-topics">
+      <kbd aria-hidden="true">/</kbd>
+    </div>
+    <p class="found" role="status"></p>
+    <nav aria-label="Help topics">
+      <ul id="help-topics">
+        <li><a href="getting-around.html">Getting around</a></li>
+        <li><a href="marking-files.html">Marking files</a></li>
+        <li><a href="copy-move-and-conflicts.html">Copy, move and conflicts</a></li>
+        <li><a href="replace-in-files.html">Replace in files</a></li>
+        <li><a href="checksums.html">Checksums</a></li>
+        <li><a href="disk-usage.html">Disk usage</a></li>
+        <li><a href="duplicates-and-large-files.html">Duplicates and large files</a></li>
+        <li><a href="synchronize-and-compare-files.html">Synchronize and compare files</a></li>
+        <li><a href="git.html">Git: stage, commit, pull, push</a></li>
+        <li><a href="git-view.html">Git view</a></li>
+        <li><a href="resolve-merge-conflicts.html">Resolve merge conflicts</a></li>
+        <li><a href="multi-rename.html">Multi-rename</a></li>
+        <li><a href="trash-and-deleting.html">Trash and deleting</a></li>
+        <li><a href="find-and-panelize.html">Find and Panelize</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="quick-folders.html">Quick folders</a></li>
+        <li><a href="tabs.html">Tabs</a></li>
+        <li><a href="views-per-folder.html">Views per folder</a></li>
+        <li><a href="folders-you-use.html">Folders you use</a></li>
+        <li><a href="folder-history.html">Folder history</a></li>
+        <li><a href="remote-folders.html">Remote folders: SSH, FTP and shares</a></li>
+        <li><a href="views.html">Views</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="drag-and-drop.html">Drag and drop</a></li>
+        <li><a href="folder-sizes.html">Folder sizes</a></li>
+        <li><a href="context-menu.html">Context menu</a></li>
+        <li><a href="permissions-and-links.html">Permissions and links</a></li>
+        <li><a href="appearance-and-themes.html">Appearance and themes</a></li>
+        <li><a href="colour-rules-and-theme-files.html">Colour rules and theme files</a></li>
+        <li><a href="command-palette.html">Command palette</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="key-bindings.html">Key bindings</a></li>
+        <li><a href="editor.html">Editor</a></li>
+        <li><a href="terminal.html">Terminal</a></li>
+        <li><a href="terminal-file-links.html">Terminal file links</a></li>
+        <li><a href="user-menu.html">User menu</a></li>
+        <li><a href="viewer.html">Viewer</a></li>
+        <li><a href="quick-view.html">Quick view</a></li>
+        <li><a href="folder-tree.html">Folder tree</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="crash-reports.html">Crash reports</a></li>
+        <li><a href="quick-look.html">Quick Look</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main id="text" tabindex="-1">
+    <p class="kicker"><a href="./">// help</a></p>
+    <h1>Gallery</h1>
+    <div class="about">
+      <div class="os" role="group" aria-label="Keys for">
+        <button type="button" data-os="mac">Mac</button><button type="button" data-os="pc">Linux and Windows</button>
+      </div>
+      <p>The keys yafim starts with. Yours are in Options › Key bindings…</p>
+    </div>
+<p><kbd class="mac">⌘G</kbd><span class="both"> | </span><kbd class="pc">Ctrl+G</kbd> (View › Gallery, or the path bar's button) shows the panel's items one at a time, as big as the window allows, starting with the one under the cursor: the marked items, or every one in the folder when none is marked. It opens in any folder. The header's All · Media (a switches) shows every item or the pictures and videos only; it always opens on All. Pictures are PNG, JPEG, GIF, WebP, BMP, TIFF, ICO and SVG, and on a Mac HEIC and camera RAW too; on servers and in archives as well. The same header holds Play, the slideshow's interval and Bigger; under it a row lists the keys for what is shown. Its × closes it, and ? (the round button at the header's end, or the key) brings it back.</p>
+<p>Anything else is shown as the quick view shows it: Markdown rendered, code coloured, PDF pages, tables, data as a tree (t), video and audio with their players and their details as a few badges, a folder's contents; what has no preview, its icon. <kbd>↑</kbd> <kbd>↓</kbd> and <kbd>PgUp</kbd> <kbd>PgDn</kbd> scroll a long document. On a video or audio Space plays it (P the slideshow), <kbd>⇧←</kbd> <kbd>⇧→</kbd> seek and <kbd>↑</kbd> <kbd>↓</kbd> change the volume. <kbd>Enter</kbd> on a folder goes into it; <kbd>Backspace</kbd> on its first item, or <kbd>⌘↑</kbd> (<kbd>Alt+↑</kbd>), comes back out.</p>
+<p><kbd>→</kbd> <kbd>←</kbd> (or <kbd>PgDn</kbd>, <kbd>PgUp</kbd>, <kbd>Backspace</kbd>) go to the next or previous picture, Home and End to the first and last; the strip along the bottom shows the neighbours, a click on one shows it; the wheel or a trackpad swipe over the strip scrolls it, the item shown staying. Space (or P) plays a slideshow and pauses it, moving on every few seconds (− and + change how many, from 1 to 60; 3 at first, remembered), from the last back to the first. It shows pictures and videos and skips the rest; a video plays to its end first.</p>
+<p>Del moves the item to the Trash at once and shows the next; <kbd>⌘Z</kbd> (<kbd>Ctrl+Z</kbd>) brings it back. A folder, and anything on a server or in an archive (where there is no Trash), asks first. F (<kbd>⌘⌃F</kbd> on a Mac, <kbd>F11</kbd> elsewhere) makes the item bigger in the window: the header, the keys row and a video's or a sound's details step aside, the strip stays. F again takes the same over the whole screen; a third time shows the item alone, on black; a fourth goes back, and the slideshow plays on through all four. A video follows: bigger, its controls lie over it, hiding while it plays; shown alone, <kbd>←</kbd> <kbd>→</kbd> seek it (<kbd>PgUp</kbd> and <kbd>PgDn</kbd> still go between items). <kbd>Esc</kbd> goes back to the window first, then closes the gallery, with the panel's cursor on the last item shown. Without the header, a bar over the item's top names it and its place (4 / 27) and holds Play or Pause with the slideshow's interval, F's next step and <kbd>Esc</kbd>; it shows when the pointer moves or a key is pressed, and for a moment on each new item, and goes with a playing video's controls.</p>
+<p>A pinch, or ⌘ (Ctrl) with the wheel, zooms in at the pointer, up to 8×; zoomed in, drag it or use the wheel to move around, and a sharper copy is made from the file. A double-click or 1 shows the actual size, another double-click or 0 fits it again; the header says the zoom. Zooming in pauses the slideshow; each picture starts fitted.</p>
+    <p class="version">Describes yafim 0.199.0.</p>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span>yafim — Yet Another File Manager · Rust + egui</span>
+    <nav class="flinks" aria-label="Footer">
+      <a href="../features.html">features</a>
+      <a href="./" aria-current="page">help</a>
+      <a href="../privacy.html">privacy</a>
+      <a href="../terms.html">terms</a>
+      <a href="https://github.com/ancane/yafim">github</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

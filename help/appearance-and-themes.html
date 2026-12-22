@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Written from help/ in yafim's source by `write_help`: change it there, not here. -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appearance and themes — yafim help</title>
+<meta name="description" content="Language: Options › Settings… › Language picks English or Ukrainian, or follows the system (the default); it changes at once. This help is in…">
+<meta name="theme-color" content="#0B0F14">
+<script src="../assets/theme.js"></script>
+<script src="../assets/help.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/landing.css">
+<link rel="stylesheet" href="../assets/help.css">
+</head>
+<body class="help-page topic">
+<a class="skip" href="#text">Skip to the text</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../" aria-label="yafim home"><span class="dot" aria-hidden="true"></span>yafim</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="../features.html" class="act narrow-off">features</a>
+      <a href="./" class="act" aria-current="true">help</a>
+      <div class="theme-ctl">
+        <button class="look-btn" type="button" aria-label="Switch the look"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <div class="theme-menu">
+          <button class="theme-btn" id="theme-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-list"><span class="sr-only">Theme: </span><span class="theme-name">Mint</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <ul class="theme-list" id="theme-list" role="listbox" aria-label="Theme" tabindex="-1" hidden>
+            <li role="option" id="theme-opt-mint" data-value="mint" aria-selected="true"><span class="sw sw-mint" aria-hidden="true"></span>Mint<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+            <li role="option" id="theme-opt-amber" data-value="amber" aria-selected="false"><span class="sw sw-amber" aria-hidden="true"></span>Amber<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+            <li role="option" id="theme-opt-catppuccin" data-value="catppuccin" aria-selected="false"><span class="sw sw-catppuccin" aria-hidden="true"></span>Catppuccin<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+          </ul>
+        </div>
+      </div>
+      <a class="btn btn-primary narrow-off" href="https://github.com/ancane/yafim/releases/latest">Download</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap help">
+  <aside class="side">
+    <div class="find">
+      <label class="sr-only" for="help-find">Search help</label>
+      <input id="help-find" type="search" placeholder="Search help" autocomplete="off" spellcheck="false" aria-controls="help-topics">
+      <kbd aria-hidden="true">/</kbd>
+    </div>
+    <p class="found" role="status"></p>
+    <nav aria-label="Help topics">
+      <ul id="help-topics">
+        <li><a href="getting-around.html">Getting around</a></li>
+        <li><a href="marking-files.html">Marking files</a></li>
+        <li><a href="copy-move-and-conflicts.html">Copy, move and conflicts</a></li>
+        <li><a href="replace-in-files.html">Replace in files</a></li>
+        <li><a href="checksums.html">Checksums</a></li>
+        <li><a href="disk-usage.html">Disk usage</a></li>
+        <li><a href="duplicates-and-large-files.html">Duplicates and large files</a></li>
+        <li><a href="synchronize-and-compare-files.html">Synchronize and compare files</a></li>
+        <li><a href="git.html">Git: stage, commit, pull, push</a></li>
+        <li><a href="git-view.html">Git view</a></li>
+        <li><a href="resolve-merge-conflicts.html">Resolve merge conflicts</a></li>
+        <li><a href="multi-rename.html">Multi-rename</a></li>
+        <li><a href="trash-and-deleting.html">Trash and deleting</a></li>
+        <li><a href="find-and-panelize.html">Find and Panelize</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="quick-folders.html">Quick folders</a></li>
+        <li><a href="tabs.html">Tabs</a></li>
+        <li><a href="views-per-folder.html">Views per folder</a></li>
+        <li><a href="folders-you-use.html">Folders you use</a></li>
+        <li><a href="folder-history.html">Folder history</a></li>
+        <li><a href="remote-folders.html">Remote folders: SSH, FTP and shares</a></li>
+        <li><a href="views.html">Views</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="drag-and-drop.html">Drag and drop</a></li>
+        <li><a href="folder-sizes.html">Folder sizes</a></li>
+        <li><a href="context-menu.html">Context menu</a></li>
+        <li><a href="permissions-and-links.html">Permissions and links</a></li>
+        <li><a href="appearance-and-themes.html" aria-current="page">Appearance and themes</a></li>
+        <li><a href="colour-rules-and-theme-files.html">Colour rules and theme files</a></li>
+        <li><a href="command-palette.html">Command palette</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="key-bindings.html">Key bindings</a></li>
+        <li><a href="editor.html">Editor</a></li>
+        <li><a href="terminal.html">Terminal</a></li>
+        <li><a href="terminal-file-links.html">Terminal file links</a></li>
+        <li><a href="user-menu.html">User menu</a></li>
+        <li><a href="viewer.html">Viewer</a></li>
+        <li><a href="quick-view.html">Quick view</a></li>
+        <li><a href="folder-tree.html">Folder tree</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="crash-reports.html">Crash reports</a></li>
+        <li><a href="quick-look.html">Quick Look</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main id="text" tabindex="-1">
+    <p class="kicker"><a href="./">// help</a></p>
+    <h1>Appearance and themes</h1>
+    <div class="about">
+      <div class="os" role="group" aria-label="Keys for">
+        <button type="button" data-os="mac">Mac</button><button type="button" data-os="pc">Linux and Windows</button>
+      </div>
+      <p>The keys yafim starts with. Yours are in Options › Key bindings…</p>
+    </div>
+<p>Language: Options › Settings… › Language picks English or Ukrainian, or follows the system (the default); it changes at once. This help is in English for now.</p>
+<p>Options › Translations… (or Translations… beside Language) opens over both panels and changes any text: pick it in the list, type below, Save (<kbd>⌘S</kbd> or <kbd>F2</kbd>; <kbd>F10</kbd> closes). It shows at once, in every window. Missing lists texts with no translation, Changed by me your own, Reset takes one back. Only your changes are kept, in languages/ beside the settings (Open languages folder), so new versions still bring their texts. Add language… starts a language yafim lacks. A file you change in another editor is noticed when Translations or Settings opens: Update applies it.</p>
+<p>Options › Appearance… holds everything about how yafim looks. At the top right, Every window or This window says what the cards, the switch, the opacities and the blur set: every window's, or only this window's own (see Windows). Beside it, System, Light and Dark: the catalogue's families have a dark and a light version, and yafim follows the system or keeps to the one you choose. The switch also decides which themes the cards hold: Light lists the light themes, Dark the dark ones, System them all. Moving the switch takes a theme of that look with it, if your theme can't paint it: the same scheme's dark or light half when the catalogue has one, otherwise the first theme of that look — chosen from the cards the filter leaves, so the card it lands on is one you can see, and the row is brought to the card you are on whenever it is laid out again — after a switch or after a word in the filter box — only as far as the card needs: a card already on screen leaves the row where it was, one at its edge is nudged into view, at once rather than slid there. Below, the themes as small pictures, each name in a band at the foot of its card in the theme's own colours, centred there on one line or two, the whole name shown on pointing when even two are not enough: 222 themes — the base24 catalogue, kept exactly as its authors published it (Abyssal, Cerulean Signal, Dracula, Tokyo Night, Zenburn and the rest), plus the three schemes yafim made for itself (Mint, the default, dark at first, Amber and Graphite); click one, or Left and Right on that row. The box right above them filters them, with how many are left at the row's right: type a word, the row narrows to the themes whose name holds it (a word that matches none leaves the row as tall, saying so), and <kbd>Escape</kbd> (or the × at the box's end) clears the word before it closes the dialog. Then the panels' and the terminal's opacity, the blur strength, syntax highlighting, how tightly the rows sit (Compact, Normal, Roomy) and an accent bar at the left of the cursor row (on at first); the path bar's buttons are in Settings › Panels. Save theme as file… and Open themes folder are in the bottom row, beside Close; Colour rules have their own Options › Colour rules….</p>
+<p>Most of them come from the tinted-theming project’s base24 schemes; Mint, Amber and Graphite are yafim’s own, in the same shape.</p>
+<p>Up and Down move between the rows; Left and Right choose on the highlighted one (an opacity by 5%), Space switches a checkbox, and <kbd>Enter</kbd> or <kbd>Escape</kbd> closes. Every change applies at once and is remembered.</p>
+<p><kbd class="mac">⌘=</kbd><span class="mac"> or </span><kbd class="mac">⌘+</kbd><span class="mac"> or </span><kbd class="mac">⇧⌘+</kbd><span class="both"> | </span><kbd class="pc">Ctrl+=</kbd><span class="pc"> or </span><kbd class="pc">Ctrl++</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+Shift++</kbd> and <kbd class="mac">⌘-</kbd><span class="both"> | </span><kbd class="pc">Ctrl+-</kbd> make everything bigger or smaller, <kbd class="mac">⌘0</kbd><span class="both"> | </span><kbd class="pc">Ctrl+0</kbd> goes back to the default size (View › Text size › Reset size, which shows the size now and is greyed at 100%); the text size is remembered too.</p>
+    <p class="version">Describes yafim 0.199.0.</p>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <span>yafim — Yet Another File Manager · Rust + egui</span>
+    <nav class="flinks" aria-label="Footer">
+      <a href="../features.html">features</a>
+      <a href="./" aria-current="page">help</a>
+      <a href="../privacy.html">privacy</a>
+      <a href="../terms.html">terms</a>
+      <a href="https://github.com/ancane/yafim">github</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
