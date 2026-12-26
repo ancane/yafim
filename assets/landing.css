@@ -194,7 +194,8 @@ section[id] { scroll-margin-top: 76px; }
   .show-row { grid-template-columns: 1.45fr 1fr; gap: 48px; }
   .show-row.flip figure { order: 2; }
 }
-.show-row figure a { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-2); box-shadow: 0 24px 60px var(--shadow); transition: border-color 200ms ease, transform 200ms ease; }
+.show-row figure a:not(.themed) { display: block; }
+.show-row figure a { border-radius: 12px; overflow: hidden; border: 1px solid var(--border-2); box-shadow: 0 24px 60px var(--shadow); transition: border-color 200ms ease, transform 200ms ease; }
 .show-row figure a:hover { border-color: var(--accent-dim); transform: translateY(-2px); }
 .show-row img { display: block; width: 100%; height: auto; }
 .show-row h3 { font-family: var(--mono); font-size: 22px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 12px; }
