@@ -46,7 +46,7 @@
 .help main > p { margin-bottom: 16px; overflow-wrap: anywhere; }
 .help kbd {
   display: inline-block; padding: 0 6px; border-radius: 5px;
-  font-family: var(--mono); font-size: 0.84em; line-height: 1.6; white-space: nowrap;
+  font-family: var(--keys); font-size: 0.92em; letter-spacing: 0.04em; line-height: 1.6; white-space: nowrap;
   color: var(--text); background: var(--panel-2); border: 1px solid var(--border-2);
 }
 .about {
@@ -79,7 +79,8 @@
 }
 .keygroups dl div + div { border-top: 1px solid var(--border); }
 .keygroups dt { color: var(--muted); }
-.keygroups dd { text-align: right; font-size: 13px; color: var(--faint); }
+.keygroups dd { text-align: right; font-size: 14px; color: var(--faint); }
+.keygroups kbd { min-width: 30px; padding: 1px 9px; font-size: 16px; text-align: center; }
 .keys-page .version a { color: var(--accent); }
 
 /* One system's keys, once help.js has set which; both without it. */

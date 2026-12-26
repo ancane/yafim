@@ -105,6 +105,8 @@
 :root {
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  /* Keys: the system's font, whose ⇧ ⌥ ⌘ and arrows are as big as its letters (the mono has none). */
+  --keys: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
   --radius: 10px;
   --accent-10: color-mix(in srgb, var(--accent) 10%, transparent);
   --accent-18: color-mix(in srgb, var(--accent) 18%, transparent);
