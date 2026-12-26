@@ -1,4 +1,4 @@
-/* yafim's site: the help pages. Which system's keys show, and the search, which runs here in the
+/* yafim's site: the help pages and keys.html. Which system's keys show, and the search, which runs here in the
    page: nothing typed is sent anywhere. Loaded in <head>, so the keys are right before it paints. */
 (function () {
   var KEY = 'yafim-site-keys';
@@ -40,16 +40,17 @@
         os = b.getAttribute('data-os');
         try { localStorage.setItem(KEY, os); } catch (e) {}
         showOs();
-        if (input.value) search();
+        if (input && input.value) search();
       });
     });
 
     var input = document.getElementById('help-find');
     var list = document.getElementById('help-topics');
     var found = document.querySelector('.found');
+    showOs();
+    if (!input) return; // keys.html has no search
     var all = list.innerHTML;
     var at = -1;
-    showOs();
 
     // The text to search comes when it is first needed.
     var asked = false;

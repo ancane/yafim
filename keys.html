@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Written from help/keys.txt in yafim's source by `write_help`: change it there, not here. -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keys — yafim</title>
+<meta name="description" content="The keys worth learning first, as yafim starts. Options › Key bindings… in yafim lists every one, and changes any.">
+<meta name="theme-color" content="#0B0F14">
+<script src="assets/theme.js"></script>
+<script src="assets/help.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/landing.css">
+<link rel="stylesheet" href="assets/help.css">
+</head>
+<body class="help-page">
+<a class="skip" href="#text">Skip to the keys</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./" aria-label="yafim home"><span class="dot" aria-hidden="true"></span>yafim</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="features.html" class="act">features</a>
+      <a href="keys.html" class="act" aria-current="page">keys</a>
+      <a href="help/" class="act">help</a>
+      <div class="theme-ctl">
+        <button class="look-btn" type="button" aria-label="Switch the look"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+        <div class="theme-menu">
+          <button class="theme-btn" id="theme-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="theme-list"><span class="sr-only">Theme: </span><span class="theme-name">Mint</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <ul class="theme-list" id="theme-list" role="listbox" aria-label="Theme" tabindex="-1" hidden>
+            <li role="option" id="theme-opt-mint" data-value="mint" aria-selected="true"><span class="sw sw-mint" aria-hidden="true"></span>Mint<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+            <li role="option" id="theme-opt-amber" data-value="amber" aria-selected="false"><span class="sw sw-amber" aria-hidden="true"></span>Amber<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+            <li role="option" id="theme-opt-catppuccin" data-value="catppuccin" aria-selected="false"><span class="sw sw-catppuccin" aria-hidden="true"></span>Catppuccin<svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="5 12 10 17 19 7"/></svg></li>
+          </ul>
+        </div>
+      </div>
+      <a class="btn btn-primary" href="https://github.com/ancane/yafim/releases/latest">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap help keys-page" id="text" tabindex="-1">
+  <h1>Keys</h1>
+  <p class="lead">The keys worth learning first, as yafim starts. Options › Key bindings… in yafim lists every one, and changes any.</p>
+  <div class="os" role="group" aria-label="Keys for">
+    <button type="button" data-os="mac">Mac</button><button type="button" data-os="pc">Linux and Windows</button>
+  </div>
+<div class="keygroups">
+<section><h2>Getting around</h2><dl>
+<div><dt>Switch panel</dt><dd><kbd class="mac">⇥</kbd><span class="both"> | </span><kbd class="pc">Tab</kbd></dd></div>
+<div><dt>Open a folder or file</dt><dd><kbd>Enter</kbd></dd></div>
+<div><dt>Up a folder</dt><dd><kbd class="mac">⌫</kbd><span class="both"> | </span><kbd class="pc">Backspace</kbd></dd></div>
+<div><dt>Back</dt><dd><kbd class="mac">⌘←</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Left</kbd><span class="pc"> or </span><kbd class="pc">Alt+Left</kbd></dd></div>
+<div><dt>Forward</dt><dd><kbd class="mac">⌘→</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Right</kbd><span class="pc"> or </span><kbd class="pc">Alt+Right</kbd></dd></div>
+<div><dt>Folder history</dt><dd><kbd class="mac">⌘Y</kbd><span class="mac"> or </span><kbd class="mac">⌥↓</kbd><span class="both"> | </span><kbd class="pc">Alt+H</kbd><span class="pc"> or </span><kbd class="pc">Alt+Down</kbd></dd></div>
+<div><dt>Search folders, files, servers and commands</dt><dd><kbd class="mac">⌘K</kbd><span class="both"> | </span><kbd class="pc">Ctrl+K</kbd></dd></div>
+<div><dt>Go to a folder by its path</dt><dd><kbd class="mac">⇧⌘G</kbd><span class="both"> | </span><kbd class="pc">Ctrl+L</kbd></dd></div>
+<div><dt>Switch drive</dt><dd><kbd class="mac">⌘D</kbd><span class="both"> | </span><kbd class="pc">Ctrl+S</kbd></dd></div>
+<div><dt>Connect to server</dt><dd><kbd class="mac">⌥⌘K</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+K</kbd></dd></div>
+<div><dt>Quick folders 1–9</dt><dd><kbd class="mac">⌃1 … ⌃9</kbd><span class="both"> | </span><kbd class="pc">Ctrl+1 … Ctrl+9</kbd></dd></div>
+<div><dt>The list of quick folders</dt><dd><kbd class="mac">⌘S</kbd><span class="both"> | </span><kbd class="pc">Ctrl+D</kbd></dd></div>
+<div><dt>Hidden files</dt><dd><kbd class="mac">⌘.</kbd><span class="mac"> or </span><kbd class="mac">⌃H</kbd><span class="both"> | </span><kbd class="pc">Ctrl+H</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+.</kbd></dd></div>
+</dl></section>
+<section><h2>Files</h2><dl>
+<div><dt>View</dt><dd><kbd class="mac">F3</kbd><span class="mac"> or </span><kbd class="mac">⌘3</kbd><span class="both"> | </span><kbd class="pc">F3</kbd></dd></div>
+<div><dt>Edit</dt><dd><kbd class="mac">F4</kbd><span class="mac"> or </span><kbd class="mac">⌘4</kbd><span class="both"> | </span><kbd class="pc">F4</kbd></dd></div>
+<div><dt>Copy to the other panel</dt><dd><kbd class="mac">F5</kbd><span class="mac"> or </span><kbd class="mac">⌘5</kbd><span class="both"> | </span><kbd class="pc">F5</kbd></dd></div>
+<div><dt>Move or rename</dt><dd><kbd class="mac">F6</kbd><span class="mac"> or </span><kbd class="mac">⌘6</kbd><span class="both"> | </span><kbd class="pc">F6</kbd></dd></div>
+<div><dt>New folder</dt><dd><kbd class="mac">F7</kbd><span class="mac"> or </span><kbd class="mac">⌘7</kbd><span class="both"> | </span><kbd class="pc">F7</kbd></dd></div>
+<div><dt>New file</dt><dd><kbd class="mac">⇧F4</kbd><span class="mac"> or </span><kbd class="mac">⌥⌘N</kbd><span class="both"> | </span><kbd class="pc">Shift+F4</kbd></dd></div>
+<div><dt>Move to the Trash, asking first</dt><dd><kbd class="mac">F8</kbd><span class="mac"> or </span><kbd class="mac">⌘8</kbd><span class="both"> | </span><kbd class="pc">F8</kbd></dd></div>
+<div><dt>Move to the Trash at once</dt><dd><kbd class="mac">⌦</kbd><span class="both"> | </span><kbd class="pc">Delete</kbd></dd></div>
+<div><dt>Delete permanently</dt><dd><kbd class="mac">⇧F8</kbd><span class="mac"> or </span><kbd class="mac">⇧⌘8</kbd><span class="both"> | </span><kbd class="pc">Shift+F8</kbd></dd></div>
+<div><dt>Undo</dt><dd><kbd class="mac">⌘Z</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Z</kbd></dd></div>
+<div><dt>Redo</dt><dd><kbd class="mac">⇧⌘Z</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Y</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+Shift+Z</kbd></dd></div>
+<div><dt>Rename many files</dt><dd><kbd class="mac">⌃M</kbd><span class="both"> | </span><kbd class="pc">Ctrl+M</kbd></dd></div>
+<div><dt>Permissions, dates and attributes</dt><dd><kbd class="mac">⌘I</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+I</kbd></dd></div>
+</dl></section>
+<section><h2>Selecting and finding</h2><dl>
+<div><dt>Select or unselect the item</dt><dd><kbd class="mac">Insert</kbd><span class="both"> | </span><kbd class="pc">Insert</kbd><span class="pc"> or </span><kbd class="pc">Space</kbd></dd></div>
+<div><dt>Select all files</dt><dd><kbd class="mac">⌘A</kbd><span class="both"> | </span><kbd class="pc">Ctrl+A</kbd></dd></div>
+<div><dt>Find files by name or contents</dt><dd><kbd class="mac">⌘F</kbd><span class="mac"> or </span><kbd class="mac">⌥F7</kbd><span class="mac"> or </span><kbd class="mac">⇧F7</kbd><span class="mac"> or </span><kbd class="mac">⇧⌘F</kbd><span class="mac"> or </span><kbd class="mac">⌃⇧F</kbd><span class="mac"> or </span><kbd class="mac">⇧⌘7</kbd><span class="mac"> or </span><kbd class="mac">⌥⌘7</kbd><span class="both"> | </span><kbd class="pc">Alt+F7</kbd><span class="pc"> or </span><kbd class="pc">Shift+F7</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+Shift+F</kbd></dd></div>
+<div><dt>Replace in files</dt><dd><kbd class="mac">⌥⌘F</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+F</kbd></dd></div>
+<div><dt>Compare folders</dt><dd><kbd class="mac">⇧F2</kbd><span class="mac"> or </span><kbd class="mac">⇧⌘C</kbd><span class="mac"> or </span><kbd class="mac">⇧⌘2</kbd><span class="both"> | </span><kbd class="pc">Shift+F2</kbd></dd></div>
+<div><dt>Synchronize folders</dt><dd><kbd class="mac">⇧⌘B</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+S</kbd></dd></div>
+<div><dt>Count a folder's size</dt><dd><kbd class="mac">⌥Space</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Space</kbd></dd></div>
+<div><dt>Disk usage</dt><dd><kbd class="mac">⇧⌘U</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+U</kbd></dd></div>
+</dl></section>
+<section><h2>Looking at files</h2><dl>
+<div><dt>Quick view in the other panel</dt><dd><kbd class="mac">⌃Q</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Q</kbd></dd></div>
+<div class="mac"><dt>Quick Look</dt><dd><kbd>Space</kbd></dd></div>
+<div><dt>List</dt><dd><kbd class="mac">⌥⌘1</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+1</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+F1</kbd></dd></div>
+<div><dt>Thumbnails</dt><dd><kbd class="mac">⌥⌘2</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+2</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+Shift+F1</kbd></dd></div>
+<div><dt>Gallery</dt><dd><kbd class="mac">⌘G</kbd><span class="both"> | </span><kbd class="pc">Ctrl+G</kbd></dd></div>
+<div><dt>Wide panel</dt><dd><kbd class="mac">⌘J</kbd><span class="mac"> or </span><kbd class="mac">⌥⌘E</kbd><span class="both"> | </span><kbd class="pc">Ctrl+J</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+Alt+E</kbd></dd></div>
+<div><dt>Folder tree</dt><dd><kbd class="mac">⇧⌘K</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+K</kbd></dd></div>
+<div><dt>Appearance</dt><dd><kbd class="mac">⌘'</kbd><span class="both"> | </span><kbd class="pc">Ctrl+'</kbd></dd></div>
+</dl></section>
+<section><h2>Tabs and windows</h2><dl>
+<div><dt>New tab in the panel</dt><dd><kbd class="mac">⌘T</kbd><span class="both"> | </span><kbd class="pc">Ctrl+T</kbd></dd></div>
+<div><dt>Close tab</dt><dd><kbd class="mac">⌘W</kbd><span class="both"> | </span><kbd class="pc">Ctrl+W</kbd></dd></div>
+<div><dt>New window</dt><dd><kbd class="mac">⌘N</kbd><span class="both"> | </span><kbd class="pc">Ctrl+N</kbd></dd></div>
+<div><dt>Windows 1–9</dt><dd><kbd class="mac">⌃⌘1 … ⌃⌘9</kbd><span class="both"> | </span><kbd class="pc">Alt+1 … Alt+9</kbd></dd></div>
+<div><dt>Next window</dt><dd><kbd class="mac">⌘`</kbd><span class="both"> | </span><kbd class="pc">Ctrl+`</kbd></dd></div>
+<div><dt>Settings</dt><dd><kbd class="mac">⌘;</kbd><span class="mac"> or </span><kbd class="mac">⌘,</kbd><span class="both"> | </span><kbd class="pc">Ctrl+;</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+,</kbd></dd></div>
+<div><dt>Your own commands</dt><dd><kbd class="mac">F2</kbd><span class="mac"> or </span><kbd class="mac">⌘2</kbd><span class="both"> | </span><kbd class="pc">F2</kbd></dd></div>
+<div><dt>Quit</dt><dd><kbd class="mac">F10</kbd><span class="mac"> or </span><kbd class="mac">⌘Q</kbd><span class="both"> | </span><kbd class="pc">F10</kbd></dd></div>
+</dl></section>
+<section><h2>Terminal</h2><dl>
+<div><dt>Show or hide the terminal</dt><dd><kbd class="mac">⌘O</kbd><span class="mac"> or </span><kbd class="mac">⌃O</kbd><span class="both"> | </span><kbd class="pc">Ctrl+O</kbd></dd></div>
+<div><dt>Split right</dt><dd><kbd class="mac">⌘\</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+D</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+Shift+O</kbd></dd></div>
+<div><dt>Split down</dt><dd><kbd class="mac">⇧⌘\</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+E</kbd></dd></div>
+<div><dt>Next pane</dt><dd><kbd class="mac">⌘]</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+]</kbd></dd></div>
+<div><dt>Zoom the pane</dt><dd><kbd class="mac">⇧⌘↩</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+X</kbd></dd></div>
+<div><dt>Close the pane</dt><dd><kbd class="mac">⌘W</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+W</kbd></dd></div>
+</dl></section>
+<section><h2>Git</h2><dl>
+<div><dt>Git view</dt><dd><kbd class="mac">⌥⌘G</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+G</kbd></dd></div>
+<div><dt>Stage</dt><dd><kbd class="mac">⌥⌘A</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+A</kbd></dd></div>
+<div><dt>Commit</dt><dd><kbd class="mac">⌥⌘C</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+C</kbd></dd></div>
+<div><dt>Pull</dt><dd><kbd class="mac">⌥⌘L</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+U</kbd></dd></div>
+<div><dt>Push</dt><dd><kbd class="mac">⌘P</kbd><span class="mac"> or </span><kbd class="mac">⌥⌘P</kbd><span class="both"> | </span><kbd class="pc">Ctrl+P</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+Alt+P</kbd></dd></div>
+<div><dt>Fetch</dt><dd><kbd class="mac">⌥⌘U</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Alt+J</kbd></dd></div>
+<div><dt>Resolve conflicts</dt><dd><kbd class="mac">⇧⌘M</kbd><span class="both"> | </span><kbd class="pc">Ctrl+Shift+M</kbd></dd></div>
+</dl></section>
+<section><h2>Viewer and editor</h2><dl>
+<div><dt>Find in the text</dt><dd><kbd class="mac">F7</kbd><span class="mac"> or </span><kbd class="mac">⌘F</kbd><span class="mac"> or </span><kbd class="mac">⌘7</kbd><span class="both"> | </span><kbd class="pc">F7</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+F</kbd></dd></div>
+<div><dt>Go to line</dt><dd><kbd class="mac">F5</kbd><span class="mac"> or </span><kbd class="mac">⌘L</kbd><span class="mac"> or </span><kbd class="mac">⌘5</kbd><span class="both"> | </span><kbd class="pc">F5</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+G</kbd></dd></div>
+<div><dt>Save</dt><dd><kbd class="mac">F2</kbd><span class="mac"> or </span><kbd class="mac">⌘S</kbd><span class="mac"> or </span><kbd class="mac">⌘2</kbd><span class="both"> | </span><kbd class="pc">F2</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+S</kbd></dd></div>
+<div><dt>Wrap lines</dt><dd><kbd class="mac">F6</kbd><span class="mac"> or </span><kbd class="mac">⇧⌘W</kbd><span class="mac"> or </span><kbd class="mac">⌘6</kbd><span class="both"> | </span><kbd class="pc">F6</kbd><span class="pc"> or </span><kbd class="pc">Ctrl+Shift+W</kbd></dd></div>
+<div><dt>Line numbers</dt><dd><kbd class="mac">F9</kbd><span class="mac"> or </span><kbd class="mac">⌘9</kbd><span class="both"> | </span><kbd class="pc">F9</kbd></dd></div>
+<div><dt>Markdown preview</dt><dd><kbd class="mac">F3</kbd><span class="mac"> or </span><kbd class="mac">⌘3</kbd><span class="both"> | </span><kbd class="pc">F3</kbd></dd></div>
+<div><dt>Hex in the viewer</dt><dd><kbd class="mac">F4</kbd><span class="mac"> or </span><kbd class="mac">⌘4</kbd><span class="mac"> or </span><kbd class="mac">H</kbd><span class="both"> | </span><kbd class="pc">F4</kbd><span class="pc"> or </span><kbd class="pc">H</kbd></dd></div>
+<div><dt>Follow a growing file in the viewer</dt><dd><kbd class="mac">⇧F</kbd><span class="both"> | </span><kbd class="pc">Shift+F</kbd></dd></div>
+</dl></section>
+</div>
+  <p class="version">Keys of yafim 0.205.1. How each thing works: <a href="help/">Help</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>yafim — Yet Another File Manager · Rust + egui</span>
+    <nav class="flinks" aria-label="Footer">
+      <a href="features.html">features</a>
+      <a href="keys.html" aria-current="page">keys</a>
+      <a href="help/">help</a>
+      <a href="privacy.html">privacy</a>
+      <a href="terms.html">terms</a>
+      <a href="https://github.com/ancane/yafim">github</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

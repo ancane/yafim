@@ -50,72 +50,6 @@ a { color: inherit; }
 /* every anchored section clears the sticky nav when jumped to */
 section[id] { scroll-margin-top: 76px; }
 
-/* ── Nav ─────────────────────────────────────────────── */
-.nav {
-  position: sticky; top: 0; z-index: 50;
-  background: var(--nav-bg);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
-}
-.nav-inner {
-  display: flex; align-items: center; justify-content: space-between;
-  height: 60px;
-}
-.brand {
-  display: flex; align-items: center; gap: 10px;
-  min-height: 44px;
-  font-family: var(--mono); font-weight: 700; font-size: 18px;
-  letter-spacing: -0.02em;
-  text-decoration: none;
-}
-.brand .dot {
-  width: 9px; height: 9px; border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 10px var(--accent-glow);
-}
-.nav-links { display: flex; align-items: center; gap: 20px; }
-.nav-links a {
-  font-family: var(--mono); font-size: 13px;
-  color: var(--muted); text-decoration: none;
-  transition: color 200ms ease;
-}
-/* section links: the padding is the tap target, so it counts on desktop too */
-.nav-links a.act { padding: 12px 10px; }
-.nav-links a:hover { color: var(--text); }
-/* the section you are reading is lit in the nav (set by the scroll-spy below) */
-.nav-links a.act[aria-current] {
-  color: var(--accent);
-  box-shadow: inset 0 -2px 0 var(--accent);
-  border-radius: 2px;
-}
-.nav-links .sm { display: none; }
-/* keep the nav Download button's own colors (nav-link rules above win on specificity) */
-.nav-links a.btn-primary, .nav-links a.btn-primary:hover { color: var(--on-accent); }
-/* Narrow screens: the sticky row shrinks to 56px and keeps the sections people
-   actually hunt for on a phone, each a 44px chip. The github link drops out: the
-   footer holds it. */
-@media (max-width: 720px) {
-  .nav .wrap { padding: 0 16px; }
-  .nav-inner { height: 56px; }
-  .brand { font-size: 16px; }
-  .nav-links { gap: 6px; }
-  .nav-links .lg { display: none; }
-  .nav-links .sm { display: inline; }
-  .nav-links a.act {
-    flex: 0 0 auto;
-    min-height: 44px; padding: 0 8px; font-size: 12px;
-    display: inline-flex; align-items: center;
-    background: var(--panel); border: 1px solid var(--border-2);
-    border-radius: 8px;
-  }
-  .nav-links a.act.hide-sm { display: none; }
-  .nav-links a.btn { min-height: 44px; padding: 0 10px; font-size: 12px; }
-}
-/* The narrowest phones (320px): the row can't hold the new chip, and what's
-   new is the first block under the hero anyway. */
-@media (max-width: 350px) { .nav-links a.narrow-hide { display: none; } }
-
 /* ── Buttons ─────────────────────────────────────────── */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -351,29 +285,6 @@ h2 {
 @media (min-width: 1000px) {
   .name-sec .sub { max-width: none; columns: 2; column-gap: 56px; }
 }
-.keygrid {
-  display: grid; grid-template-columns: 1fr; gap: 40px;
-}
-@media (min-width: 900px) { .keygrid { grid-template-columns: 1fr 1fr; gap: 56px; } }
-.keytable {
-  border: 1px solid var(--border); border-radius: var(--radius);
-  overflow: hidden; background: var(--panel);
-  font-family: var(--mono); font-size: 13.5px;
-}
-.keyrow {
-  display: flex; align-items: center; justify-content: space-between; gap: 16px;
-  padding: 12px 18px;
-  border-bottom: 1px solid var(--border);
-}
-.keyrow:last-child { border-bottom: none; }
-.keyrow .desc { color: var(--muted); }
-.keyrow kbd {
-  font-family: var(--mono); font-size: 12px; font-weight: 600;
-  background: var(--panel-2); border: 1px solid var(--border-2);
-  border-bottom-width: 2px; border-radius: 6px;
-  padding: 3px 10px; color: var(--accent);
-  white-space: nowrap;
-}
 .principles li {
   display: flex; gap: 14px; padding: 16px 0;
   border-bottom: 1px solid var(--border);
@@ -412,14 +323,11 @@ footer {
 }
 .foot a { color: var(--muted); text-decoration: none; transition: color 200ms ease; }
 .foot a:hover { color: var(--accent); }
-.foot .flinks { display: flex; gap: 22px; }
+.foot .flinks { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 
 /* ── Landing: the three main features, then a way to the rest ── */
 .all-features { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
 .all-features .note { font-family: var(--mono); font-size: 12.5px; color: var(--faint); }
-/* The nav: the theme switch sits before Download; on a phone the section links make room. */
-.nav-links { flex-wrap: nowrap; }
-@media (max-width: 520px) { .nav-links a.narrow-off { display: none; } }
 /* The features page: its title in the h2's size, with room under the nav. */
 .features-page { padding-top: 64px; border-top: none; }
 .page-title {

@@ -22,8 +22,9 @@
   <div class="wrap nav-inner">
     <a class="brand" href="../" aria-label="yafim home"><span class="dot" aria-hidden="true"></span>yafim</a>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="../features.html" class="act narrow-off">features</a>
-      <a href="./" class="act" aria-current="true">help</a>
+      <a href="../features.html" class="act">features</a>
+      <a href="../keys.html" class="act">keys</a>
+      <a href="./" class="act" aria-current="page">help</a>
       <div class="theme-ctl">
         <button class="look-btn" type="button" aria-label="Switch the look"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
         <div class="theme-menu">
@@ -35,7 +36,7 @@
           </ul>
         </div>
       </div>
-      <a class="btn btn-primary narrow-off" href="https://github.com/ancane/yafim/releases/latest">Download</a>
+      <a class="btn btn-primary" href="https://github.com/ancane/yafim/releases/latest">Download</a>
     </nav>
   </div>
 </header>
@@ -109,7 +110,7 @@
 <p>Changes apply at once, in every open window, and are kept in keys.toml in yafim's settings folder: Show file reveals it, and Edit file opens it in the editor, where saving applies it at once too. A change made to the file elsewhere is noticed when Key bindings or Settings opens: Update applies it, Show lists the lines yafim would leave out; nothing is checked in the background. The file ends with every command's name and default keys, commented out: copy a line, remove the #, and change the keys. It lists only what you changed and can be edited by hand or copied to another computer. The function-key bar, the menus and the hints show the keys as they are now; this help shows the ones yafim starts with.</p>
 <p>Holding Shift or Alt re-labels the function-key bar to preview that combination's F-keys; a key with no command for the combination shows its plain label greyed, and does nothing until you release the modifier.</p>
 <p>On a Mac the function-key bar names the ⌘ keys: <kbd>⌘1</kbd> to <kbd>⌘9</kbd> by position, and the last key its way out (⌘ Quit in the panels, its Q lit as the key, <kbd>Esc</kbd> in the viewer and the editor); the F-keys work as well. Holding Shift shows its own ten keys, <kbd>⇧⌘1</kbd> to <kbd>⇧⌘0</kbd>, and Option <kbd>⌥⌘1</kbd> to <kbd>⌥⌘0</kbd>: each runs what Shift or Option with the F-key of its number runs (<kbd>⇧⌘2</kbd> Compare, <kbd>⌥⌘5</kbd> Compress, <kbd>⌥⌘9</kbd> the menu bar). <kbd>⇧⌘3</kbd>, <kbd>⇧⌘4</kbd> and <kbd>⇧⌘5</kbd> are macOS's screenshot keys and say so. A key whose last letter starts a word of the name shows that letter lit in the name: ⌘ Quit. Settings › Panels › Function-key bar shows ⌘ keys turns it back to the F-keys.</p>
-    <p class="version">Describes yafim 0.199.0.</p>
+    <p class="version">Describes yafim 0.205.1.</p>
   </main>
 </div>
 
@@ -118,6 +119,7 @@
     <span>yafim — Yet Another File Manager · Rust + egui</span>
     <nav class="flinks" aria-label="Footer">
       <a href="../features.html">features</a>
+      <a href="../keys.html">keys</a>
       <a href="./" aria-current="page">help</a>
       <a href="../privacy.html">privacy</a>
       <a href="../terms.html">terms</a>

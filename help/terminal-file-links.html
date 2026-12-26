@@ -22,8 +22,9 @@
   <div class="wrap nav-inner">
     <a class="brand" href="../" aria-label="yafim home"><span class="dot" aria-hidden="true"></span>yafim</a>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="../features.html" class="act narrow-off">features</a>
-      <a href="./" class="act" aria-current="true">help</a>
+      <a href="../features.html" class="act">features</a>
+      <a href="../keys.html" class="act">keys</a>
+      <a href="./" class="act" aria-current="page">help</a>
       <div class="theme-ctl">
         <button class="look-btn" type="button" aria-label="Switch the look"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
         <div class="theme-menu">
@@ -35,7 +36,7 @@
           </ul>
         </div>
       </div>
-      <a class="btn btn-primary narrow-off" href="https://github.com/ancane/yafim/releases/latest">Download</a>
+      <a class="btn btn-primary" href="https://github.com/ancane/yafim/releases/latest">Download</a>
     </nav>
   </div>
 </header>
@@ -107,7 +108,7 @@
 <p>Tools that mark up their output as links (ls --hyperlink, ripgrep, many build tools) show it underlined in the accent colour in the terminal; hovering says where a link goes. ⌘-click (Ctrl+click elsewhere) follows it; a plain click still only selects text.</p>
 <p>yafim also recognizes plain paths itself: a word in the output that names an existing file or folder — relative to the folder the shell last reported, or the panel folder the terminal opened in — is clickable, and so are “path:line” positions and plain web addresses. Those stay plain text until you point at one: the word under the pointer — and only that word — gets an accent underline, the hand cursor appears and the tooltip says where the link goes. This is what makes “git status” clickable without any configuration. A path glued to a key with “=” — a log line like “raw-request=/logs/a.json”, a flag like “--file=src/app.rs” — links the path alone. A name with spaces links whole when the words next to it spell a path that exists (`~/Library/Application Support/…`), spaces and all; two spaces or a piece of punctuation between words end it. Paths inside single words are not detected. Settings › Detect paths and links in output turns this off; links the program marks up itself keep working.</p>
 <p>A link to a file hides the terminal and puts the active panel on that file; a link to a folder navigates the panel there; a “path:line” position opens the file in the editor with the cursor on that line. Every other link (http, https, mailto, …) opens with the system’s default handler. In a terminal on a server (ssh) nothing is opened: yafim cannot resolve paths on the server.</p>
-    <p class="version">Describes yafim 0.199.0.</p>
+    <p class="version">Describes yafim 0.205.1.</p>
   </main>
 </div>
 
@@ -116,6 +117,7 @@
     <span>yafim — Yet Another File Manager · Rust + egui</span>
     <nav class="flinks" aria-label="Footer">
       <a href="../features.html">features</a>
+      <a href="../keys.html">keys</a>
       <a href="./" aria-current="page">help</a>
       <a href="../privacy.html">privacy</a>
       <a href="../terms.html">terms</a>
