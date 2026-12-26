@@ -162,7 +162,7 @@
       <div class="fcard">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8L4 8.8h6.1z"/></svg></span>
         <h3>File ops that never lose data</h3>
-        <p>F5 copy, F6 move/rename, F7 mkdir, F8 to the OS trash — permanent delete is a separate, always-confirmed action. Conflicts ask (overwrite / skip / rename / all). Long ops run with a cancellable progress dialog.</p>
+        <p>F5 copy, F6 move/rename, F7 mkdir, F8 to the OS trash — permanent delete is a separate, always-confirmed action. Conflicts ask — Replace, Skip, Keep both or Replace if older, for one or for all — and say how the two files differ. Long ops run with a cancellable progress dialog.</p>
         <p class="keys"><kbd>F5</kbd><kbd>F6</kbd><kbd>F7</kbd><kbd>F8</kbd><kbd>⇧F8</kbd> permanent</p>
       </div>
       <div class="fcard">
@@ -174,7 +174,7 @@
       <div class="fcard">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.5 15a9 9 0 1 0 2.1-9.4L1 10"/></svg></span>
         <h3>Undo</h3>
-        <p>Each move, rename or move to the Trash is one step back, however many files it took — the last twenty of them. Copies and permanent deletes are left alone: Undo never deletes anything.</p>
+        <p>Each move, rename, copy, new file or folder, Replace in files or move to the Trash is one step back, however many files it took — the last twenty of them, kept after you quit. What a copy made goes to the Trash. Permanent deletes and copies onto a server are not undone.</p>
         <p class="keys"><kbd>⌘Z</kbd> undo <kbd>⌘⇧Z</kbd> redo</p>
       </div>
       <div class="fcard">
@@ -187,12 +187,12 @@
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg></span>
         <h3>Duplicates and large files</h3>
         <p>Find the files you keep twice — by their contents, not their names — in numbered groups, with the space the extra copies take. Mark duplicates keeps the oldest, the newest or the shortest path; F8 sends the rest to the Trash. Or list every file from a size, biggest first. Both land in the panel, where every key works on them.</p>
-        <p class="keys">Tools › Find duplicates… <kbd>F8</kbd> trash the copies</p>
+        <p class="keys">Tools › Compare › Find duplicates… <kbd>F8</kbd> trash the copies</p>
       </div>
       <div class="fcard">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><line x1="7" y1="7" x2="13" y2="7"/><line x1="7" y1="17" x2="10" y2="17"/></svg></span>
         <h3>Operations side by side</h3>
-        <p>Copies and moves can run in the background while you keep working, several at once, with a live indicator on the function-key bar. Pause them, reorder the waiting ones, and resume a copy that broke off — only the rest is copied. The operations log keeps what ran, what failed and why.</p>
+        <p>Copies and moves can run in the background while you keep working, several at once, with their progress in the status line. Pause them, reorder the waiting ones, and resume a copy that broke off — only the rest is copied. The operations log keeps what ran, what failed and why.</p>
         <p class="keys">progress › Background <kbd>⌘⇧L</kbd> log</p>
       </div>
       <div class="fcard">
@@ -217,7 +217,7 @@
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v10"/><polyline points="8 7 12 3 16 7"/><path d="M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/><line x1="4" y1="14" x2="20" y2="14"/></svg></span>
         <h3>Eject a drive properly</h3>
         <p>⏏ in Switch drive, or ⌘E, ejects USB sticks, cards, disk images and network shares the system's way — flush and unmount, not just leave. Panels and tabs on the drive move to your home folder first; a terminal or copy still using it keeps it, and says why.</p>
-        <p class="keys"><kbd>⌘⇧S</kbd> switch drive <kbd>⌘E</kbd> eject</p>
+        <p class="keys"><kbd>⌘D</kbd> switch drive <kbd>⌘E</kbd> eject</p>
       </div>
       <span class="cluster"><i>//</i> getting there</span>
       <div class="fcard">
@@ -236,13 +236,13 @@
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.5 15a9 9 0 1 0 2.1-9.4L1 10"/></svg></span>
         <h3>Folder history</h3>
         <p>Each panel remembers where it has been: back and forward like a browser (the mouse buttons too), and a filterable list of recent folders that survives a restart.</p>
-        <p class="keys"><kbd>⌘[</kbd> back <kbd>⌘]</kbd> forward <kbd>⌘Y</kbd> list</p>
+        <p class="keys"><kbd>⌘←</kbd> back <kbd>⌘→</kbd> forward <kbd>⌘Y</kbd> list</p>
       </div>
       <div class="fcard">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="9" x2="9" y2="20"/></svg></span>
         <h3>Views per folder, layouts saved</h3>
-        <p>Each folder remembers its sort and columns. Windows come back where they were, terminal included, and named layouts restore a whole setup in one go.</p>
-        <p class="keys">Window menu</p>
+        <p>Let each folder remember its own sort and columns. Windows come back where they were, terminal included, and named layouts restore a whole setup in one go.</p>
+        <p class="keys">Left › View › Remember per folder · Window menu</p>
       </div>
       <span class="cluster"><i>//</i> looking at files</span>
       <div class="fcard">
@@ -272,7 +272,7 @@
       <div class="fcard">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="13" y2="16"/></svg></span>
         <h3>Right-click when you want it</h3>
-        <p>A context menu for the file, the marked items or the folder itself, every entry showing its key so the mouse teaches you the keyboard. Copy path, reveal in Finder, open a terminal there.</p>
+        <p>A context menu for the file, the marked items or the folder itself, every entry showing its key so the mouse teaches you the keyboard. Open with, copy the path, reveal in Finder, tags and permissions.</p>
         <p class="keys"><kbd>right-click</kbd> <kbd>⇧F10</kbd> at the cursor</p>
       </div>
       <span class="cluster"><i>//</i> changing files</span>
@@ -291,7 +291,7 @@
       <div class="fcard">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8v13H3V8"/><rect x="1" y="3" width="22" height="5" rx="1"/><polyline points="9 13 12 16 15 13"/><line x1="12" y1="10" x2="12" y2="16"/></svg></span>
         <h3>Compress and extract</h3>
-        <p>Pack the marked items into zip or tar (gz, bz2, xz, zst) with progress and Cancel — Fast zip by default — and extract any of them. Zips can be password-protected (AES), changed in place, and opened right on a server.</p>
+        <p>Pack the marked items into a zip, tar.gz or 7z with progress and Cancel, and extract every archive yafim opens. Zip and 7z take a password (AES-256); zips, tars and 7z can be changed in place, and archives open right on a server.</p>
         <p class="keys"><kbd>⌥F5</kbd> / <kbd>⌘⇧P</kbd> pack <kbd>⌘⇧E</kbd> extract</p>
       </div>
       <div class="fcard">
@@ -303,7 +303,7 @@
       <div class="fcard">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></span>
         <h3>Tags, dates and attributes</h3>
-        <p>Coloured tags after a file's name — Finder's own on a Mac, Dolphin's on Linux — set on the marked items, marked by, and searched for. Change modified and created dates, and see or remove extended attributes, the quarantine flag among them.</p>
+        <p>Coloured tags after a file's name — Finder's own on a Mac, Dolphin's on Linux — set on the marked items, marked by, and searched for. Change modified and created dates, and see, edit or remove extended attributes, the quarantine flag among them.</p>
         <p class="keys"><kbd>⌘⌥T</kbd> tags <kbd>⌘I</kbd> dates and attributes</p>
       </div>
       <span class="cluster"><i>//</i> find, compare, verify</span>
@@ -334,7 +334,7 @@
       <div class="fcard">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></span>
         <h3>Checksums and verify after copy</h3>
-        <p>SHA-256, SHA-1, MD5 and BLAKE3 for the marked files: copy them, save a .sha256 file, or verify one. Turn on Verify after copying and every copy is read back and compared before it counts as done.</p>
+        <p>SHA-256, SHA-512, MD5, BLAKE3 and more for the marked files: copy them, compare with a hash from a download page, save a .sha256 file, or verify one. Turn on Verify after copying and every copy is read back and compared before it counts as done.</p>
         <p class="keys">Tools › Checksum…</p>
       </div>
       <span class="cluster"><i>//</i> servers and your own setup</span>
@@ -387,7 +387,7 @@
         <div class="keyrow" role="row"><span class="desc" role="cell">Quick Look preview (macOS), arrows walk it</span><kbd role="cell">Space</kbd></div>
         <div class="keyrow" role="row"><span class="desc" role="cell">Find files by name / content</span><kbd role="cell">⌘F</kbd></div>
         <div class="keyrow" role="row"><span class="desc" role="cell">Quick folders 1–9 / the list</span><kbd role="cell">Ctrl+1…9 · ⌘S</kbd></div>
-        <div class="keyrow" role="row"><span class="desc" role="cell">Switch drive</span><kbd role="cell">⌘⇧S</kbd></div>
+        <div class="keyrow" role="row"><span class="desc" role="cell">Switch drive</span><kbd role="cell">⌘D</kbd></div>
         <div class="keyrow" role="row"><span class="desc" role="cell">Connect to a server over SSH</span><kbd role="cell">⌥⌘K</kbd></div>
         <div class="keyrow" role="row"><span class="desc" role="cell">Count size</span><kbd role="cell">⌥Space</kbd></div>
         <div class="keyrow" role="row"><span class="desc" role="cell">Back / forward / folder history</span><kbd role="cell">⌘← · ⌘→ · ⌘Y</kbd></div>
@@ -401,7 +401,7 @@
         <div class="keyrow" role="row"><span class="desc" role="cell">Search — folders, files, servers, commands / commands in tabs</span><kbd role="cell">⌘K · F9</kbd></div>
         <div class="keyrow" role="row"><span class="desc" role="cell">Go to folder by its path</span><kbd role="cell">⌘⇧G</kbd></div>
         <div class="keyrow" role="row"><span class="desc" role="cell">New tab / folder tree</span><kbd role="cell">⌘T · ⌘⇧K</kbd></div>
-        <div class="keyrow" role="row"><span class="desc" role="cell">Undo a move, rename or trash</span><kbd role="cell">⌘Z</kbd></div>
+        <div class="keyrow" role="row"><span class="desc" role="cell">Undo a move, copy, rename or trash</span><kbd role="cell">⌘Z</kbd></div>
         <div class="keyrow" role="row"><span class="desc" role="cell">List / thumbnails / gallery of any folder</span><kbd role="cell">⌘⌥1 · ⌘⌥2 · ⌘G</kbd></div>
         <div class="keyrow" role="row"><span class="desc" role="cell">Appearance — theme, opacity, blur</span><kbd role="cell">⌘'</kbd></div>
       </div>

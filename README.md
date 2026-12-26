@@ -36,7 +36,7 @@ folder, user or server names in it; the next start shows it to you and asks befo
 - **Two panels** with tabs, marks, sorting, quick folders, folder history and a folder tree;
   thumbnails, a gallery of any folder and a wide panel when you want more on screen.
 - **File operations that never lose data**: copy, move, Trash by default, conflicts that ask,
-  copies that resume, checksums, Undo for moves, renames and the Trash, and instant clones on
+  copies that resume, checksums, Undo for moves, copies, renames and the Trash, and instant clones on
   APFS.
 - **A built-in terminal** with splits, which follows the panel's folder and opens paths it
   prints.
@@ -68,7 +68,7 @@ place of ⌘ on Linux and Windows):
 | F9 | Every command, by menu |
 | ⌘O | Terminal |
 | ⌘T / ⌘N | New tab / new window |
-| ⌘Z | Undo a move, rename or Trash |
+| ⌘Z | Undo a move, copy, rename or Trash |
 
 On a Mac, ⌘1…⌘9 stand in for F1…F9, which need the Fn key on most keyboards.
 
