@@ -79,8 +79,8 @@ Found a bug or missing something? Open an [issue](https://github.com/ancane/yafi
 ## This repository
 
 It holds yafim's releases and its website: `index.html`, the pictures in `img/`, taken from the
-real app by its test suite, and the help in `help/`, written from the app's source (edit it there,
-not here). The app's source is developed in a separate repository. To look
+real app by its test suite, and Help, one page, `help/index.html`. The text between `write_help`
+marks there and in `keys.html` is written from the app's source; the rest is edited here. The app's source is developed in a separate repository. To look
 at the website locally:
 
 ```sh
