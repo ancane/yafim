@@ -6,7 +6,7 @@ key away — with a real terminal in splits, a quick view that reads almost anyt
 cloud drives in a panel, and as many windows as you like, each with its own theme. For macOS,
 Linux and Windows.
 
-![yafim with see-through panels over a desktop: a project with git marks on the left, its README rendered in the quick view on the right](img/see-through-desktop.webp)
+![yafim: two panels, see-through](img/see-through-desktop.webp)
 
 ## Download
 
