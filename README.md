@@ -14,12 +14,12 @@ Get the latest version from **[Releases](https://github.com/ancane/yafim/release
 
 | System | File | Notes |
 |---|---|---|
-| macOS 11+ (Apple Silicon and Intel) | `yafim-X.Y.Z-macos-universal.dmg` | Or with Homebrew: `brew install --cask ancane/yafim/yafim` |
+| macOS 11+ | `yafim-X.Y.Z-macos-apple-silicon.dmg` (M1 and newer) or `yafim-X.Y.Z-macos-intel.dmg` | Or with Homebrew: `brew install --cask ancane/yafim/yafim` |
 | Linux, 64-bit (glibc 2.35+: Ubuntu 22.04+, Debian 12+, Fedora 36+) | `.deb`, `.rpm` or `.tar.gz` | `sudo apt install ./yafim_*.deb` or `sudo dnf install ./yafim-*.rpm`; ffmpeg, offered with them, plays videos |
 | Windows, 64-bit | `.zip` | Unpack anywhere and run `yafim.exe`; no installer |
 
-**First launch.** The Mac app is signed ad hoc, not by Apple, so macOS asks once: right-click
-the app › Open, or System Settings › Privacy & Security › Open Anyway. The Windows exe is not
+**First launch.** The Mac app is signed ad hoc, not by Apple, so macOS asks once: System
+Settings › Privacy & Security › Open Anyway. The Windows exe is not
 signed, so SmartScreen asks once: More info › Run anyway.
 
 **Updates.** yafim updates itself: once a day, if you allow it (Settings › Updates), it checks
