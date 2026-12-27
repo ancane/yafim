@@ -3,8 +3,8 @@
 A keyboard-first, two-panel file manager in the spirit of Midnight Commander, written in Rust
 with [egui](https://github.com/emilk/egui). Two panels, a function-key bar and every command one
 key away — with a real terminal in splits, a quick view that reads almost anything, servers and
-cloud drives in a panel, and as many windows as you like, each with its own theme. For macOS,
-Linux and Windows.
+cloud drives in a panel, and as many windows as you like, each with its own theme. For macOS;
+Linux and Windows are not released yet.
 
 ![yafim: two panels, see-through](img/see-through-desktop.webp)
 
@@ -15,18 +15,14 @@ Get the latest version from **[Releases](https://github.com/ancane/yafim/release
 | System | File | Notes |
 |---|---|---|
 | macOS 11+ | `yafim-X.Y.Z-macos-apple-silicon.dmg` (M1 and newer) or `yafim-X.Y.Z-macos-intel.dmg` | Or with Homebrew: `brew install --cask ancane/yafim/yafim` |
-| Linux, 64-bit (glibc 2.35+: Ubuntu 22.04+, Debian 12+, Fedora 36+) | `.deb`, `.rpm` or `.tar.gz` | `sudo apt install ./yafim_*.deb` or `sudo dnf install ./yafim-*.rpm`; ffmpeg, offered with them, plays videos |
-| Windows, 64-bit | `.zip` | Unpack anywhere and run `yafim.exe`; no installer |
 
-**First launch.** The Mac app is signed ad hoc, not by Apple, so macOS asks once: System
-Settings › Privacy & Security › Open Anyway. The Windows exe is not
-signed, so SmartScreen asks once: More info › Run anyway.
+**First launch.** The app is signed ad hoc, not by Apple, so macOS asks once: System Settings ›
+Privacy & Security › Open Anyway.
 
 **Updates.** yafim updates itself: once a day, if you allow it (Settings › Updates), it checks
 this repository's latest release, whose list of files is signed, and offers **Update to …** in
 the menu bar. Install and restart downloads the new version, checks it against the signed list
-and restarts into it. Installs from a `.deb` or `.rpm` are updated by the package manager
-instead.
+and restarts into it.
 
 **Privacy.** Nothing leaves your machine without asking. A crash leaves a report with no file,
 folder, user or server names in it; the next start shows it to you and asks before sending it.
@@ -57,8 +53,7 @@ repository.
 
 ## Keys
 
-F1 opens Help on the website (`help/`), and Options › Key bindings… lists every key. The everyday ones, as on a Mac (Ctrl in
-place of ⌘ on Linux and Windows):
+F1 opens Help on the website (`help/`), and Options › Key bindings… lists every key. The everyday ones, as on a Mac:
 
 | | |
 |---|---|
