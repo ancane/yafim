@@ -10,16 +10,17 @@ Linux and Windows are not released yet.
 
 ## Download
 
-Get the latest version from **[Releases](https://github.com/ancane/yafim/releases/latest)**:
+yafim is in beta. Get the latest version from **[Releases](https://github.com/ancane/yafim/releases)**:
 
 | System | File | Notes |
 |---|---|---|
-| macOS 11+ | `yafim-X.Y.Z-macos-apple-silicon.dmg` (M1 and newer) or `yafim-X.Y.Z-macos-intel.dmg` | Or with Homebrew: `brew install --cask ancane/yafim/yafim` |
+| macOS 11+ | `yafim-X.Y.Z-macos-apple-silicon.dmg` (M1 and newer) or `yafim-X.Y.Z-macos-intel.dmg` | Homebrew comes with the first final release |
 
 **First launch.** The app is signed ad hoc, not by Apple, so macOS asks once: System Settings ›
 Privacy & Security › Open Anyway.
 
-**Updates.** yafim updates itself: once a day, if you allow it (Settings › Updates), it checks
+**Updates.** Betas do not update themselves: new ones are on the Releases page. From the first final release
+yafim updates itself: once a day, if you allow it (Settings › Updates), it checks
 this repository's latest release, whose list of files is signed, and offers **Update to …** in
 the menu bar. Install and restart downloads the new version, checks it against the signed list
 and restarts into it.
